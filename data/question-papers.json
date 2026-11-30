@@ -1,15 +1,15 @@
 {
   "metadata": {
-    "generated_at": "2026-11-26T05:33:09.008198+00:00",
+    "generated_at": "2026-11-30T12:58:34.803299+00:00",
     "source": "student.rajagiritech.ac.in",
     "page_url": "https://student.rajagiritech.ac.in/qp_downloads",
-    "paper_count": 3375,
+    "paper_count": 3411,
     "notes": []
   },
   "papers": [
     {
       "id": "cfc44b6d4f1c0039",
-      "sl_no": "2936",
+      "sl_no": "2937",
       "question_paper_code": "3D Design to Digital Fabrication: CAD, CAM & AM Essentials",
       "course_name": "3D Design to Digital Fabrication: CAD, CAM & AM Essentials",
       "course_code": "102907/ME531M",
@@ -24,7 +24,7 @@
     },
     {
       "id": "ec773a301d0fe4a8",
-      "sl_no": "3351",
+      "sl_no": "3379",
       "question_paper_code": "3D Design to Digital Fabrication: CAD, CAM & AM Essentials",
       "course_name": "3D Design to Digital Fabrication: CAD, CAM & AM Essentials",
       "course_code": "102907/ME531M",
@@ -54,7 +54,7 @@
     },
     {
       "id": "161a73fe544c77d9",
-      "sl_no": "3006",
+      "sl_no": "3023",
       "question_paper_code": "ADDITIVE MANUFACTURING",
       "course_name": "ADDITIVE MANUFACTURING",
       "course_code": "102907/ME401M",
@@ -84,7 +84,7 @@
     },
     {
       "id": "d69732fcc5552d84",
-      "sl_no": "3176",
+      "sl_no": "3193",
       "question_paper_code": "Adhoc and Wireless Sensor Networks#",
       "course_name": "Adhoc and Wireless Sensor Networks#",
       "course_code": "101004/IT804C",
@@ -264,7 +264,7 @@
     },
     {
       "id": "a1fdd19358baeae7",
-      "sl_no": "3234",
+      "sl_no": "3252",
       "question_paper_code": "Advanced Construction Practices and Construction Equipment",
       "course_name": "Advanced Construction Practices and Construction Equipment",
       "course_code": "102007/CE703A",
@@ -428,6 +428,21 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215049.pdf"
     },
     {
+      "id": "51e077ab098ad0c0",
+      "sl_no": "3412",
+      "question_paper_code": "Advanced Control Theory",
+      "course_name": "Advanced Control Theory",
+      "course_code": "102002/AE701H",
+      "actual_subject_code": null,
+      "semester": "S7",
+      "exam_type": "Regular",
+      "admission_year": 2023,
+      "exam_month": "April",
+      "exam_year": 2023,
+      "raw_exam_details": "B. Tech. Seventh Semester Honour (2023 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217047.pdf"
+    },
+    {
       "id": "d4d6d38463d25b33",
       "sl_no": "1583",
       "question_paper_code": "Advanced Control Theory",
@@ -444,7 +459,7 @@
     },
     {
       "id": "5d909de0b3ac2078",
-      "sl_no": "2928",
+      "sl_no": "2929",
       "question_paper_code": "Advanced Control Theory",
       "course_name": "Advanced Control Theory",
       "course_code": "101002/AE701H",
@@ -459,7 +474,7 @@
     },
     {
       "id": "d18126fec43df607",
-      "sl_no": "3107",
+      "sl_no": "3124",
       "question_paper_code": "Advanced Control Theory",
       "course_name": "Advanced Control Theory",
       "course_code": "102005/EE600C",
@@ -504,7 +519,7 @@
     },
     {
       "id": "f29c33f4fdf2c104",
-      "sl_no": "3376",
+      "sl_no": "3411",
       "question_paper_code": "Advanced Data Structures and Algorithms",
       "course_name": "Advanced Data Structures and Algorithms",
       "course_code": "202902/CO100B",
@@ -561,6 +576,21 @@
       "exam_year": 2025,
       "raw_exam_details": "S1 Mtech Regular (2025 admns.) November 2025",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215506.pdf"
+    },
+    {
+      "id": "3ef543ee96317312",
+      "sl_no": "3409",
+      "question_paper_code": "Advanced Digital System Design",
+      "course_name": "Advanced Digital System Design",
+      "course_code": "202105/EC101D",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 M.Tech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216938.pdf"
     },
     {
       "id": "5ccd95672ee0425f",
@@ -804,7 +834,7 @@
     },
     {
       "id": "52d36c2d01b9fe23",
-      "sl_no": "3116",
+      "sl_no": "3133",
       "question_paper_code": "Advanced Manufacturing Technology",
       "course_name": "Advanced Manufacturing Technology",
       "course_code": "102006/ME600A",
@@ -819,7 +849,7 @@
     },
     {
       "id": "282edae729c85df2",
-      "sl_no": "3117",
+      "sl_no": "3134",
       "question_paper_code": "Advanced Manufacturing Technology",
       "course_name": "Advanced Manufacturing Technology",
       "course_code": "102006/ME600A",
@@ -878,8 +908,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/213447.pdf"
     },
     {
+      "id": "6277e0aa661daa0d",
+      "sl_no": "3362",
+      "question_paper_code": "ADVANCED MECHANICS OF FLUIDS",
+      "course_name": "ADVANCED MECHANICS OF FLUIDS",
+      "course_code": "102006/ME502H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217011.pdf"
+    },
+    {
       "id": "0818300e35b2eb48",
-      "sl_no": "2920",
+      "sl_no": "2921",
       "question_paper_code": "ADVANCED MECHANICS OF FLUIDS",
       "course_name": "ADVANCED MECHANICS OF FLUIDS",
       "course_code": "102006/ME502H",
@@ -1029,7 +1074,7 @@
     },
     {
       "id": "e810388e7056cae0",
-      "sl_no": "3372",
+      "sl_no": "3406",
       "question_paper_code": "Advanced Microcontrollers & Real Time Operating Systems",
       "course_name": "Advanced Microcontrollers & Real Time Operating Systems",
       "course_code": "202105/EC100A",
@@ -1104,7 +1149,7 @@
     },
     {
       "id": "d050e873ee0a12de",
-      "sl_no": "3203",
+      "sl_no": "3220",
       "question_paper_code": "Advanced Operating Systems",
       "course_name": "Advanced Operating Systems",
       "course_code": "202106/CS200A",
@@ -1119,7 +1164,7 @@
     },
     {
       "id": "14cb165eb0da88c7",
-      "sl_no": "3132",
+      "sl_no": "3149",
       "question_paper_code": "Advanced Optimization Techniques#",
       "course_name": "Advanced Optimization Techniques#",
       "course_code": "101008/MA807B",
@@ -1149,7 +1194,7 @@
     },
     {
       "id": "6a2f57ed9d7291cc",
-      "sl_no": "3248",
+      "sl_no": "3266",
       "question_paper_code": "Advanced Social, Text and Media Analytics",
       "course_name": "Advanced Social, Text and Media Analytics",
       "course_code": "102009/CU702B",
@@ -1224,7 +1269,7 @@
     },
     {
       "id": "1e6719fa0d027e5c",
-      "sl_no": "3005",
+      "sl_no": "3022",
       "question_paper_code": "ADVANCED THERMODYNAMICS",
       "course_name": "ADVANCED THERMODYNAMICS",
       "course_code": "102006/ME402H",
@@ -1254,7 +1299,7 @@
     },
     {
       "id": "e3c083778791a30c",
-      "sl_no": "3219",
+      "sl_no": "3237",
       "question_paper_code": "Aerospace and Navigational Instruments",
       "course_name": "Aerospace and Navigational Instruments",
       "course_code": "102002/AE703B",
@@ -1404,7 +1449,7 @@
     },
     {
       "id": "e04117ae6b1787e9",
-      "sl_no": "3076",
+      "sl_no": "3093",
       "question_paper_code": "AI Concepts",
       "course_name": "AI Concepts",
       "course_code": "102902/CO600D",
@@ -1419,7 +1464,7 @@
     },
     {
       "id": "ead663fce9b02aeb",
-      "sl_no": "3077",
+      "sl_no": "3094",
       "question_paper_code": "AI Concepts",
       "course_name": "AI Concepts",
       "course_code": "102902/CO600D",
@@ -1434,7 +1479,7 @@
     },
     {
       "id": "bde88f1b9b477f97",
-      "sl_no": "3139",
+      "sl_no": "3156",
       "question_paper_code": "Air Quality Management#",
       "course_name": "Air Quality Management#",
       "course_code": "101007/CE806B",
@@ -1809,7 +1854,7 @@
     },
     {
       "id": "3afc6449c1b1ab1a",
-      "sl_no": "3310",
+      "sl_no": "3328",
       "question_paper_code": "Algorithm Analysis and Design",
       "course_name": "Algorithm Analysis and Design",
       "course_code": "102903/CO500D",
@@ -1869,7 +1914,7 @@
     },
     {
       "id": "9934dfc2738b147d",
-      "sl_no": "3370",
+      "sl_no": "3403",
       "question_paper_code": "Algorithms and Complexity",
       "course_name": "Algorithms and Complexity",
       "course_code": "202102/CS100B",
@@ -2079,7 +2124,7 @@
     },
     {
       "id": "a441768cb9d73943",
-      "sl_no": "3322",
+      "sl_no": "3340",
       "question_paper_code": "Analog and Digital Communication",
       "course_name": "Analog and Digital Communication",
       "course_code": "102001/EC500D",
@@ -2349,7 +2394,7 @@
     },
     {
       "id": "b3f408f436662a1a",
-      "sl_no": "3283",
+      "sl_no": "3301",
       "question_paper_code": "Analog Circuits 1",
       "course_name": "Analog Circuits 1",
       "course_code": "102001/EC300D",
@@ -2379,7 +2424,7 @@
     },
     {
       "id": "e127a29b0d7015d8",
-      "sl_no": "2983",
+      "sl_no": "2996",
       "question_paper_code": "Analog Circuits II",
       "course_name": "Analog Circuits II",
       "course_code": "102001/EC400D",
@@ -2619,7 +2664,7 @@
     },
     {
       "id": "2c0fe8c654df2499",
-      "sl_no": "3282",
+      "sl_no": "3300",
       "question_paper_code": "Analog Electronics",
       "course_name": "Analog Electronics",
       "course_code": "102005/EE300A",
@@ -2829,7 +2874,7 @@
     },
     {
       "id": "6c0c47bcf5b1330c",
-      "sl_no": "2964",
+      "sl_no": "2969",
       "question_paper_code": "Analog Integrated Circuits",
       "course_name": "Analog Integrated Circuits",
       "course_code": "102002/AE400A",
@@ -2841,6 +2886,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S4 Btech Regular (2024 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215941.pdf"
+    },
+    {
+      "id": "f0dec3764d1ae072",
+      "sl_no": "2970",
+      "question_paper_code": "Analog Integrated Circuits",
+      "course_name": "Analog Integrated Circuits",
+      "course_code": "102002/AE400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215942.pdf"
     },
     {
       "id": "3a22b988695e0f4c",
@@ -2874,7 +2934,7 @@
     },
     {
       "id": "853980b7dcdffec7",
-      "sl_no": "3197",
+      "sl_no": "3214",
       "question_paper_code": "Analog VLSI Design",
       "course_name": "Analog VLSI Design",
       "course_code": "202105/EC200B",
@@ -2979,7 +3039,7 @@
     },
     {
       "id": "1d812b72f1d03e00",
-      "sl_no": "3216",
+      "sl_no": "3234",
       "question_paper_code": "Applied AI in IoT",
       "course_name": "Applied AI in IoT",
       "course_code": "102903/CO703B",
@@ -2993,8 +3053,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/216254.pdf"
     },
     {
+      "id": "1443ffc8ea85ce7c",
+      "sl_no": "3363",
+      "question_paper_code": "APPLIED CRYPTOGRAPHY",
+      "course_name": "APPLIED CRYPTOGRAPHY",
+      "course_code": "102009/CU501H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217013.pdf"
+    },
+    {
       "id": "f72ff050aaa0e525",
-      "sl_no": "2921",
+      "sl_no": "2922",
       "question_paper_code": "APPLIED CRYPTOGRAPHY",
       "course_name": "APPLIED CRYPTOGRAPHY",
       "course_code": "102009/CU501H",
@@ -3024,7 +3099,7 @@
     },
     {
       "id": "27c320d414c51921",
-      "sl_no": "3321",
+      "sl_no": "3339",
       "question_paper_code": "Applied Electromagnetic Theory",
       "course_name": "Applied Electromagnetic Theory",
       "course_code": "102001/EC500C",
@@ -3174,7 +3249,7 @@
     },
     {
       "id": "bd8fb114cf0ecac8",
-      "sl_no": "2948",
+      "sl_no": "2950",
       "question_paper_code": "Applied Mechanics",
       "course_name": "Applied Mechanics",
       "course_code": "102905/CE900C",
@@ -3189,7 +3264,7 @@
     },
     {
       "id": "19421e232c01934d",
-      "sl_no": "3355",
+      "sl_no": "3383",
       "question_paper_code": "Applied Mechanics",
       "course_name": "Applied Mechanics",
       "course_code": "102905/CE900C",
@@ -3219,7 +3294,7 @@
     },
     {
       "id": "1fba05a143e887dd",
-      "sl_no": "3201",
+      "sl_no": "3218",
       "question_paper_code": "Artificial and Computational Intelligence",
       "course_name": "Artificial and Computational Intelligence",
       "course_code": "202107/AD200B",
@@ -3609,7 +3684,7 @@
     },
     {
       "id": "c43511a40b7c1c12",
-      "sl_no": "3083",
+      "sl_no": "3100",
       "question_paper_code": "Artificial Intelligence",
       "course_name": "Artificial Intelligence",
       "course_code": "102009/CU600B",
@@ -3624,7 +3699,7 @@
     },
     {
       "id": "021b437a9f7ac559",
-      "sl_no": "3084",
+      "sl_no": "3101",
       "question_paper_code": "Artificial Intelligence",
       "course_name": "Artificial Intelligence",
       "course_code": "102009/CU600B",
@@ -3639,7 +3714,7 @@
     },
     {
       "id": "d8bcc3c232eddbf9",
-      "sl_no": "3205",
+      "sl_no": "3222",
       "question_paper_code": "Artificial Intelligence",
       "course_name": "Artificial Intelligence",
       "course_code": "202905/AD201E",
@@ -3654,7 +3729,7 @@
     },
     {
       "id": "5752dcea83934ef0",
-      "sl_no": "3326",
+      "sl_no": "3344",
       "question_paper_code": "Artificial Intelligence",
       "course_name": "Artificial Intelligence",
       "course_code": "102008/AD500A",
@@ -3744,7 +3819,7 @@
     },
     {
       "id": "269f3ebd45015a62",
-      "sl_no": "3007",
+      "sl_no": "3024",
       "question_paper_code": "ARTIFICIAL ORGANS AND IMPLANTS",
       "course_name": "ARTIFICIAL ORGANS AND IMPLANTS",
       "course_code": "102908/EC401M",
@@ -3819,7 +3894,7 @@
     },
     {
       "id": "41fd29052c9dbc25",
-      "sl_no": "2945",
+      "sl_no": "2947",
       "question_paper_code": "Basics of C Programming",
       "course_name": "Basics of C Programming",
       "course_code": "102905/CO200F",
@@ -4614,7 +4689,7 @@
     },
     {
       "id": "33d3b996ea54af85",
-      "sl_no": "2954",
+      "sl_no": "2958",
       "question_paper_code": "Basics of Civil and Mechanical Engineering",
       "course_name": "Basics of Civil and Mechanical Engineering",
       "course_code": "102005/CO200E_Civil",
@@ -5439,7 +5514,7 @@
     },
     {
       "id": "f6e48e21c1138511",
-      "sl_no": "2949",
+      "sl_no": "2951",
       "question_paper_code": "Basics of Electrical and Electronics Engineering",
       "course_name": "Basics of Electrical and Electronics Engineering",
       "course_code": "102902/CO200E",
@@ -5453,8 +5528,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215851.pdf"
     },
     {
+      "id": "ba745e42bcc85280",
+      "sl_no": "2952",
+      "question_paper_code": "Basics of Electrical and Electronics Engineering",
+      "course_name": "Basics of Electrical and Electronics Engineering",
+      "course_code": "102902/CO200E",
+      "actual_subject_code": null,
+      "semester": "S2",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S2 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215852.pdf"
+    },
+    {
       "id": "9ede0b389fad0028",
-      "sl_no": "3207",
+      "sl_no": "3224",
       "question_paper_code": "Basics of Electrical and Electronics Engineering",
       "course_name": "Basics of Electrical and Electronics Engineering",
       "course_code": "102902/CO200E_Electronics",
@@ -5466,6 +5556,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S2 Btech Regular (2025 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215854.pdf"
+    },
+    {
+      "id": "fe5f06e228e74e0f",
+      "sl_no": "3225",
+      "question_paper_code": "Basics of Electrical and Electronics Engineering",
+      "course_name": "Basics of Electrical and Electronics Engineering",
+      "course_code": "102902/CO200E_Electronics",
+      "actual_subject_code": null,
+      "semester": "S2",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S2 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215855.pdf"
     },
     {
       "id": "4dbb03fc71ceb211",
@@ -5529,7 +5634,7 @@
     },
     {
       "id": "0ac3186349e314ba",
-      "sl_no": "3206",
+      "sl_no": "3223",
       "question_paper_code": "Basics of Instrumentation and Mechanical Engineering",
       "course_name": "Basics of Instrumentation and Mechanical Engineering",
       "course_code": "102002/CO200E_Mechanical",
@@ -5544,7 +5649,7 @@
     },
     {
       "id": "f94b3454cf0ae3c9",
-      "sl_no": "2944",
+      "sl_no": "2946",
       "question_paper_code": "Basics of Instrumentation and Mechanical Engineering",
       "course_name": "Basics of Instrumentation and Mechanical Engineering",
       "course_code": "102002/CO200E_Instrumentation",
@@ -5634,7 +5739,7 @@
     },
     {
       "id": "0eee8c14f6f1130a",
-      "sl_no": "3229",
+      "sl_no": "3247",
       "question_paper_code": "Behavioral Economics for Engineers",
       "course_name": "Behavioral Economics for Engineers",
       "course_code": "102908/ES902D",
@@ -5679,7 +5784,7 @@
     },
     {
       "id": "46d1ac7dd098b841",
-      "sl_no": "3151",
+      "sl_no": "3168",
       "question_paper_code": "Behavioral Economics#",
       "course_name": "Behavioral Economics#",
       "course_code": "101009/ES802D",
@@ -5814,7 +5919,7 @@
     },
     {
       "id": "d005f1fd9c431bfd",
-      "sl_no": "3053",
+      "sl_no": "3070",
       "question_paper_code": "Big Data Analytics",
       "course_name": "Big Data Analytics",
       "course_code": "102008/AD600B",
@@ -5829,7 +5934,7 @@
     },
     {
       "id": "5582695d6fda3818",
-      "sl_no": "3054",
+      "sl_no": "3071",
       "question_paper_code": "Big Data Analytics",
       "course_name": "Big Data Analytics",
       "course_code": "102008/AD600B",
@@ -5904,7 +6009,7 @@
     },
     {
       "id": "1daaafdad7c44a6d",
-      "sl_no": "3193",
+      "sl_no": "3210",
       "question_paper_code": "Bigdata Analytics",
       "course_name": "Bigdata Analytics",
       "course_code": "202102/CS200A",
@@ -5964,7 +6069,7 @@
     },
     {
       "id": "23b92df5a2629e3a",
-      "sl_no": "3050",
+      "sl_no": "3067",
       "question_paper_code": "Biomedical Instrumentation",
       "course_name": "Biomedical Instrumentation",
       "course_code": "102002/AE602E",
@@ -5979,7 +6084,7 @@
     },
     {
       "id": "767b1f6a8e3caf12",
-      "sl_no": "3051",
+      "sl_no": "3068",
       "question_paper_code": "Biomedical Instrumentation",
       "course_name": "Biomedical Instrumentation",
       "course_code": "102002/AE602E",
@@ -6099,7 +6204,7 @@
     },
     {
       "id": "5ac7337232ca708a",
-      "sl_no": "3242",
+      "sl_no": "3260",
       "question_paper_code": "Block chain for cyber security",
       "course_name": "Block chain for cyber security",
       "course_code": "102903/CO702A",
@@ -6114,7 +6219,7 @@
     },
     {
       "id": "df7418a9953b899d",
-      "sl_no": "3134",
+      "sl_no": "3151",
       "question_paper_code": "Blockchain and Cybersecurity#",
       "course_name": "Blockchain and Cybersecurity#",
       "course_code": "101008/IT802C",
@@ -6219,7 +6324,7 @@
     },
     {
       "id": "9c7d92e9f9d4d6dc",
-      "sl_no": "3037",
+      "sl_no": "3054",
       "question_paper_code": "Blockchain Technologies#",
       "course_name": "Blockchain Technologies#",
       "course_code": "101003/CS802D",
@@ -6294,7 +6399,7 @@
     },
     {
       "id": "e6940777e626277b",
-      "sl_no": "3028",
+      "sl_no": "3045",
       "question_paper_code": "Building Services#",
       "course_name": "Building Services#",
       "course_code": "101007/CE807C",
@@ -6354,7 +6459,7 @@
     },
     {
       "id": "c6735ec5a18f1c0c",
-      "sl_no": "2961",
+      "sl_no": "2966",
       "question_paper_code": "Business Communication and Value Science II",
       "course_name": "Business Communication and Value Science II",
       "course_code": "102009/EN200F",
@@ -6384,7 +6489,7 @@
     },
     {
       "id": "8805e206477d56f8",
-      "sl_no": "3336",
+      "sl_no": "3354",
       "question_paper_code": "Business Communication and Value Science III",
       "course_name": "Business Communication and Value Science III",
       "course_code": "102009/EN500F",
@@ -6399,7 +6504,7 @@
     },
     {
       "id": "e410802530e410bb",
-      "sl_no": "3090",
+      "sl_no": "3107",
       "question_paper_code": "Business Communication and Value Science IV",
       "course_name": "Business Communication and Value Science IV",
       "course_code": "102009/EN600F",
@@ -6834,7 +6939,7 @@
     },
     {
       "id": "53257ba43b33afcd",
-      "sl_no": "3087",
+      "sl_no": "3104",
       "question_paper_code": "Business Strategy",
       "course_name": "Business Strategy",
       "course_code": "102009/CU600D",
@@ -6939,7 +7044,7 @@
     },
     {
       "id": "52c5d878f52107d0",
-      "sl_no": "3354",
+      "sl_no": "3382",
       "question_paper_code": "Calculus and Linear Algebra",
       "course_name": "Calculus and Linear Algebra",
       "course_code": "102908/MA100B",
@@ -6999,7 +7104,7 @@
     },
     {
       "id": "78f4d18c18a03150",
-      "sl_no": "2941",
+      "sl_no": "2942",
       "question_paper_code": "Calculus and Transforms",
       "course_name": "Calculus and Transforms",
       "course_code": "102905/MA200B",
@@ -7014,7 +7119,7 @@
     },
     {
       "id": "6467831b0ce5247c",
-      "sl_no": "2942",
+      "sl_no": "2943",
       "question_paper_code": "Calculus and Transforms",
       "course_name": "Calculus and Transforms",
       "course_code": "102905/MA200B",
@@ -7089,7 +7194,7 @@
     },
     {
       "id": "5142fb16d39ba0af",
-      "sl_no": "3280",
+      "sl_no": "3298",
       "question_paper_code": "Circuits and Network",
       "course_name": "Circuits and Network",
       "course_code": "102005/EE300C",
@@ -7299,7 +7404,7 @@
     },
     {
       "id": "3ac0a6c4fc8430a8",
-      "sl_no": "3186",
+      "sl_no": "3203",
       "question_paper_code": "Climate Change and Sustainability#",
       "course_name": "Climate Change and Sustainability#",
       "course_code": "101007/CE806D",
@@ -7341,6 +7446,21 @@
       "exam_year": 2025,
       "raw_exam_details": "S1 Mtech Regular (2025 admns.) November 2025",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215524.pdf"
+    },
+    {
+      "id": "c48c9233f1883066",
+      "sl_no": "2912",
+      "question_paper_code": "Cloud Computing",
+      "course_name": "Cloud Computing",
+      "course_code": "202902/CO100C",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 M.Tech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216932.pdf"
     },
     {
       "id": "b43d2fbd901d950a",
@@ -7629,7 +7749,7 @@
     },
     {
       "id": "cfcab6aae01005f0",
-      "sl_no": "3174",
+      "sl_no": "3191",
       "question_paper_code": "Cloud Computing#",
       "course_name": "Cloud Computing#",
       "course_code": "101004/IT803B",
@@ -7644,7 +7764,7 @@
     },
     {
       "id": "e6c08743f4b797fb",
-      "sl_no": "3088",
+      "sl_no": "3105",
       "question_paper_code": "Cloud Micro services and Application",
       "course_name": "Cloud Micro services and Application",
       "course_code": "102009/CU601E",
@@ -7734,7 +7854,7 @@
     },
     {
       "id": "f67235ad914b9452",
-      "sl_no": "3373",
+      "sl_no": "3407",
       "question_paper_code": "CMOS VLSI Design",
       "course_name": "CMOS VLSI Design",
       "course_code": "202105/EC100B",
@@ -7869,7 +7989,7 @@
     },
     {
       "id": "adbced746de8d5f8",
-      "sl_no": "3049",
+      "sl_no": "3066",
       "question_paper_code": "Communication Engineering",
       "course_name": "Communication Engineering",
       "course_code": "102002/AE600D",
@@ -7884,7 +8004,7 @@
     },
     {
       "id": "5fe80b1aa81b4c00",
-      "sl_no": "3048",
+      "sl_no": "3065",
       "question_paper_code": "Communication Engineering",
       "course_name": "Communication Engineering",
       "course_code": "102002/AE600D",
@@ -7989,7 +8109,7 @@
     },
     {
       "id": "10f078b31d00f0bd",
-      "sl_no": "2968",
+      "sl_no": "2975",
       "question_paper_code": "Communication Skills for Professionals",
       "course_name": "Communication Skills for Professionals",
       "course_code": "102908/EN900E",
@@ -8004,7 +8124,7 @@
     },
     {
       "id": "883888d4b41640bb",
-      "sl_no": "3270",
+      "sl_no": "3288",
       "question_paper_code": "Communication Skills for Professionals",
       "course_name": "Communication Skills for Professionals",
       "course_code": "102908/EN900E",
@@ -8274,7 +8394,7 @@
     },
     {
       "id": "02d77324bf89cb7b",
-      "sl_no": "3338",
+      "sl_no": "3356",
       "question_paper_code": "Compiler Design",
       "course_name": "Compiler Design",
       "course_code": "102009/CU503D",
@@ -8349,7 +8469,7 @@
     },
     {
       "id": "4844de3771b7d34d",
-      "sl_no": "3286",
+      "sl_no": "3304",
       "question_paper_code": "Complex Analysis and Partial Differential Equations",
       "course_name": "Complex Analysis and Partial Differential Equations",
       "course_code": "102902/MA300B",
@@ -8409,7 +8529,7 @@
     },
     {
       "id": "9f456f9fca4b48df",
-      "sl_no": "2950",
+      "sl_no": "2953",
       "question_paper_code": "Complex Analysis and Transforms",
       "course_name": "Complex Analysis and Transforms",
       "course_code": "102903/MA200B",
@@ -8424,7 +8544,7 @@
     },
     {
       "id": "3a101696811f964a",
-      "sl_no": "2951",
+      "sl_no": "2954",
       "question_paper_code": "Complex Analysis and Transforms",
       "course_name": "Complex Analysis and Transforms",
       "course_code": "102903/MA200B",
@@ -8499,7 +8619,7 @@
     },
     {
       "id": "7d056807f9acf116",
-      "sl_no": "3263",
+      "sl_no": "3281",
       "question_paper_code": "Complex Analysis, Partial Differential Equations and Z- Transforms",
       "course_name": "Complex Analysis, Partial Differential Equations and Z- Transforms",
       "course_code": "102903/MA300B",
@@ -8604,7 +8724,7 @@
     },
     {
       "id": "b6608eb6efcda153",
-      "sl_no": "3182",
+      "sl_no": "3199",
       "question_paper_code": "Composite Materials#",
       "course_name": "Composite Materials#",
       "course_code": "101006/ME801C",
@@ -8631,6 +8751,21 @@
       "exam_year": 2025,
       "raw_exam_details": "S1 Mtech Regular (2025 admns.) November 2025",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215499.pdf"
+    },
+    {
+      "id": "6f88d9037408b61f",
+      "sl_no": "3405",
+      "question_paper_code": "Computational Essentials for Data Science",
+      "course_name": "Computational Essentials for Data Science",
+      "course_code": "202102/CS102D",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 M.Tech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217057.pdf"
     },
     {
       "id": "e8e86f311d857630",
@@ -8664,7 +8799,7 @@
     },
     {
       "id": "af97172abdbb374e",
-      "sl_no": "3291",
+      "sl_no": "3309",
       "question_paper_code": "Computational Fluid Dynamics",
       "course_name": "Computational Fluid Dynamics",
       "course_code": "102006/ME701A",
@@ -8694,7 +8829,7 @@
     },
     {
       "id": "1ffe9ee6f9a38b8d",
-      "sl_no": "2999",
+      "sl_no": "3016",
       "question_paper_code": "COMPUTATIONAL FUNDAMENTALS FOR MACHINE LEARNING",
       "course_name": "COMPUTATIONAL FUNDAMENTALS FOR MACHINE LEARNING",
       "course_code": "102003/MA402H",
@@ -8724,7 +8859,7 @@
     },
     {
       "id": "70cbaccd064a6c16",
-      "sl_no": "3195",
+      "sl_no": "3212",
       "question_paper_code": "Computational Intelligence",
       "course_name": "Computational Intelligence",
       "course_code": "202102/CS202D",
@@ -8769,7 +8904,7 @@
     },
     {
       "id": "52e5c27c44ff7ba5",
-      "sl_no": "3215",
+      "sl_no": "3233",
       "question_paper_code": "Computational Linear Algebra",
       "course_name": "Computational Linear Algebra",
       "course_code": "102908/MA631M",
@@ -8799,7 +8934,7 @@
     },
     {
       "id": "0dbbe367ecf76d5a",
-      "sl_no": "3052",
+      "sl_no": "3069",
       "question_paper_code": "Computational Linguistics",
       "course_name": "Computational Linguistics",
       "course_code": "102008/AD600A",
@@ -9204,7 +9339,7 @@
     },
     {
       "id": "50aee3bcf38da399",
-      "sl_no": "3297",
+      "sl_no": "3315",
       "question_paper_code": "Computer Architecture and Embedded Systems",
       "course_name": "Computer Architecture and Embedded Systems",
       "course_code": "102002/AE500A",
@@ -9594,7 +9729,7 @@
     },
     {
       "id": "73061ebf2bde13c1",
-      "sl_no": "3311",
+      "sl_no": "3329",
       "question_paper_code": "Computer Graphics and Multimedia Techniques",
       "course_name": "Computer Graphics and Multimedia Techniques",
       "course_code": "102902/CO501E",
@@ -9894,7 +10029,7 @@
     },
     {
       "id": "24c79e260237ccc3",
-      "sl_no": "3082",
+      "sl_no": "3099",
       "question_paper_code": "Computer Networks",
       "course_name": "Computer Networks",
       "course_code": "102009/CU600A",
@@ -9909,7 +10044,7 @@
     },
     {
       "id": "2662b3531ba894d7",
-      "sl_no": "3307",
+      "sl_no": "3325",
       "question_paper_code": "Computer Networks",
       "course_name": "Computer Networks",
       "course_code": "102003/CS500A",
@@ -10659,7 +10794,7 @@
     },
     {
       "id": "15d3ebbe734dff12",
-      "sl_no": "3276",
+      "sl_no": "3294",
       "question_paper_code": "Computer Organization and Architecture",
       "course_name": "Computer Organization and Architecture",
       "course_code": "102009/CU300A",
@@ -10674,7 +10809,7 @@
     },
     {
       "id": "7904173b49a8366f",
-      "sl_no": "3275",
+      "sl_no": "3293",
       "question_paper_code": "Computer Organization and Architecture",
       "course_name": "Computer Organization and Architecture",
       "course_code": "102902/CO300D",
@@ -10824,7 +10959,7 @@
     },
     {
       "id": "4c33f08465d5d195",
-      "sl_no": "3285",
+      "sl_no": "3303",
       "question_paper_code": "Computer Systems",
       "course_name": "Computer Systems",
       "course_code": "102008/AD300D",
@@ -10929,7 +11064,7 @@
     },
     {
       "id": "3912670528e878c3",
-      "sl_no": "3130",
+      "sl_no": "3147",
       "question_paper_code": "Computer Vision",
       "course_name": "Computer Vision",
       "course_code": "101008/IT800A",
@@ -11049,7 +11184,7 @@
     },
     {
       "id": "790431bd065089ec",
-      "sl_no": "3173",
+      "sl_no": "3190",
       "question_paper_code": "Computer Vision#",
       "course_name": "Computer Vision#",
       "course_code": "101004/IT801B",
@@ -11064,7 +11199,7 @@
     },
     {
       "id": "e1e4784617e19f59",
-      "sl_no": "3069",
+      "sl_no": "3086",
       "question_paper_code": "Concrete Technology",
       "course_name": "Concrete Technology",
       "course_code": "102007/CE601E",
@@ -11079,7 +11214,7 @@
     },
     {
       "id": "b93cbac060b71cbf",
-      "sl_no": "3068",
+      "sl_no": "3085",
       "question_paper_code": "Concrete Technology",
       "course_name": "Concrete Technology",
       "course_code": "102007/CE601E",
@@ -11334,7 +11469,7 @@
     },
     {
       "id": "8dc703aef1e43279",
-      "sl_no": "2973",
+      "sl_no": "2982",
       "question_paper_code": "Construction Planning and Management",
       "course_name": "Construction Planning and Management",
       "course_code": "102007/CE900E",
@@ -11469,7 +11604,7 @@
     },
     {
       "id": "62e278bc211495d4",
-      "sl_no": "2972",
+      "sl_no": "2981",
       "question_paper_code": "Construction Technology and Building Drawing",
       "course_name": "Construction Technology and Building Drawing",
       "course_code": "102007/CE400D",
@@ -11664,7 +11799,7 @@
     },
     {
       "id": "8e22362e3a4b623d",
-      "sl_no": "3135",
+      "sl_no": "3152",
       "question_paper_code": "Content Based Retrieval#",
       "course_name": "Content Based Retrieval#",
       "course_code": "101008/IT801D",
@@ -11694,7 +11829,7 @@
     },
     {
       "id": "b2839702e69856a0",
-      "sl_no": "3299",
+      "sl_no": "3317",
       "question_paper_code": "Control Engineering",
       "course_name": "Control Engineering",
       "course_code": "102002/AE500C",
@@ -11994,7 +12129,7 @@
     },
     {
       "id": "3c574550e3cddf90",
-      "sl_no": "3093",
+      "sl_no": "3110",
       "question_paper_code": "Control Systems",
       "course_name": "Control Systems",
       "course_code": "102001/EC600B",
@@ -12009,7 +12144,7 @@
     },
     {
       "id": "907184e4b7d2bdf6",
-      "sl_no": "3094",
+      "sl_no": "3111",
       "question_paper_code": "Control Systems",
       "course_name": "Control Systems",
       "course_code": "102001/EC600B",
@@ -12024,7 +12159,7 @@
     },
     {
       "id": "9159960def6bfbaa",
-      "sl_no": "3246",
+      "sl_no": "3264",
       "question_paper_code": "Conversational Systems",
       "course_name": "Conversational Systems",
       "course_code": "102009/CU702A",
@@ -12038,8 +12173,38 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/216523.pdf"
     },
     {
+      "id": "63c1ee32d012b20f",
+      "sl_no": "3364",
+      "question_paper_code": "CRYPTOGRAPHIC ALGORITHMS",
+      "course_name": "CRYPTOGRAPHIC ALGORITHMS",
+      "course_code": "102003/CS501H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217014.pdf"
+    },
+    {
+      "id": "3f57f00db9b18758",
+      "sl_no": "3365",
+      "question_paper_code": "CRYPTOGRAPHIC ALGORITHMS",
+      "course_name": "CRYPTOGRAPHIC ALGORITHMS",
+      "course_code": "102004/IT501H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217017.pdf"
+    },
+    {
       "id": "b2cd0ad4e6e72408",
-      "sl_no": "2922",
+      "sl_no": "2923",
       "question_paper_code": "CRYPTOGRAPHIC ALGORITHMS",
       "course_name": "CRYPTOGRAPHIC ALGORITHMS",
       "course_code": "102003/CS501H",
@@ -12144,7 +12309,7 @@
     },
     {
       "id": "a0198860f840033b",
-      "sl_no": "3172",
+      "sl_no": "3189",
       "question_paper_code": "Cryptography and Network Security",
       "course_name": "Cryptography and Network Security",
       "course_code": "101004/IT800A",
@@ -12159,7 +12324,7 @@
     },
     {
       "id": "3fc34c3d2a52ff9f",
-      "sl_no": "3290",
+      "sl_no": "3308",
       "question_paper_code": "Cryptography and Network Security",
       "course_name": "Cryptography and Network Security",
       "course_code": "102004/IT701A",
@@ -12204,7 +12369,7 @@
     },
     {
       "id": "413acbffda958805",
-      "sl_no": "3247",
+      "sl_no": "3265",
       "question_paper_code": "Cryptology",
       "course_name": "Cryptology",
       "course_code": "102009/CU703A",
@@ -12353,6 +12518,21 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/213540.pdf"
     },
     {
+      "id": "22fedb7ded8c92fd",
+      "sl_no": "3366",
+      "question_paper_code": "DATA ANALYTICS",
+      "course_name": "DATA ANALYTICS",
+      "course_code": "102003/CS502H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216930.pdf"
+    },
+    {
       "id": "7fa8ba613ce38973",
       "sl_no": "2111",
       "question_paper_code": "Data Analytics",
@@ -12399,7 +12579,7 @@
     },
     {
       "id": "dbf593b03afd3a98",
-      "sl_no": "2923",
+      "sl_no": "2924",
       "question_paper_code": "DATA ANALYTICS",
       "course_name": "DATA ANALYTICS",
       "course_code": "102003/CS502H",
@@ -12564,7 +12744,7 @@
     },
     {
       "id": "272013c766a1538e",
-      "sl_no": "3309",
+      "sl_no": "3327",
       "question_paper_code": "Data Base Management Systems",
       "course_name": "Data Base Management Systems",
       "course_code": "102903/CO900C",
@@ -12714,7 +12894,7 @@
     },
     {
       "id": "7b5b0f917a89d59c",
-      "sl_no": "3325",
+      "sl_no": "3343",
       "question_paper_code": "Data Communication and Networking",
       "course_name": "Data Communication and Networking",
       "course_code": "102004/IT500B",
@@ -12864,7 +13044,7 @@
     },
     {
       "id": "e22b8598307693e1",
-      "sl_no": "3036",
+      "sl_no": "3053",
       "question_paper_code": "Data Compression Techniques#",
       "course_name": "Data Compression Techniques#",
       "course_code": "101003/CS804C",
@@ -12879,7 +13059,7 @@
     },
     {
       "id": "01822ea2c160e17b",
-      "sl_no": "3035",
+      "sl_no": "3052",
       "question_paper_code": "Data Compression Techniques#",
       "course_name": "Data Compression Techniques#",
       "course_code": "101003/CS804C",
@@ -12909,7 +13089,7 @@
     },
     {
       "id": "2c3d7ae56c5f47fe",
-      "sl_no": "3008",
+      "sl_no": "3025",
       "question_paper_code": "DATA MINING",
       "course_name": "DATA MINING",
       "course_code": "102905/AD401M",
@@ -12939,7 +13119,7 @@
     },
     {
       "id": "1fbcacceef84227f",
-      "sl_no": "3009",
+      "sl_no": "3026",
       "question_paper_code": "DATA MINING",
       "course_name": "DATA MINING",
       "course_code": "102905/AD401M",
@@ -12954,7 +13134,7 @@
     },
     {
       "id": "7f11edf6aa0c6785",
-      "sl_no": "3113",
+      "sl_no": "3130",
       "question_paper_code": "Data Mining",
       "course_name": "Data Mining",
       "course_code": "102004/IT600C",
@@ -12969,7 +13149,7 @@
     },
     {
       "id": "95b150ae7ea7b795",
-      "sl_no": "3114",
+      "sl_no": "3131",
       "question_paper_code": "Data Mining",
       "course_name": "Data Mining",
       "course_code": "102004/IT600C",
@@ -12999,7 +13179,7 @@
     },
     {
       "id": "e2f228e6499bdb35",
-      "sl_no": "3337",
+      "sl_no": "3355",
       "question_paper_code": "Data Mining and Analytics",
       "course_name": "Data Mining and Analytics",
       "course_code": "102009/CU501D",
@@ -13104,7 +13284,7 @@
     },
     {
       "id": "c01ae33811eced12",
-      "sl_no": "3041",
+      "sl_no": "3058",
       "question_paper_code": "Data Mining#",
       "course_name": "Data Mining#",
       "course_code": "101003/CS806C",
@@ -13119,7 +13299,7 @@
     },
     {
       "id": "39528c07858d089f",
-      "sl_no": "3040",
+      "sl_no": "3057",
       "question_paper_code": "Data Mining#",
       "course_name": "Data Mining#",
       "course_code": "101003/CS806C",
@@ -13299,7 +13479,7 @@
     },
     {
       "id": "28c6f31ca9745f79",
-      "sl_no": "3368",
+      "sl_no": "3401",
       "question_paper_code": "Data Science",
       "course_name": "Data Science",
       "course_code": "202108/IT100B",
@@ -13314,7 +13494,7 @@
     },
     {
       "id": "2756dd93e731991e",
-      "sl_no": "2930",
+      "sl_no": "2931",
       "question_paper_code": "Data Science for Engineers",
       "course_name": "Data Science for Engineers",
       "course_code": "102905/AD531M",
@@ -13329,7 +13509,7 @@
     },
     {
       "id": "5385791f3c79141b",
-      "sl_no": "3345",
+      "sl_no": "3373",
       "question_paper_code": "Data Science for Engineers",
       "course_name": "Data Science for Engineers",
       "course_code": "102905/AD531M",
@@ -13644,7 +13824,7 @@
     },
     {
       "id": "e0520caea348e064",
-      "sl_no": "3273",
+      "sl_no": "3291",
       "question_paper_code": "Data Structures",
       "course_name": "Data Structures",
       "course_code": "102903/CO300B",
@@ -13809,7 +13989,7 @@
     },
     {
       "id": "867e1e76267d2579",
-      "sl_no": "2955",
+      "sl_no": "2959",
       "question_paper_code": "Data Structures and Algorithms",
       "course_name": "Data Structures and Algorithms",
       "course_code": "102009/CU200A",
@@ -13944,7 +14124,7 @@
     },
     {
       "id": "81854220d38fbcd8",
-      "sl_no": "2919",
+      "sl_no": "2920",
       "question_paper_code": "Data VISUALIZATION",
       "course_name": "Data VISUALIZATION",
       "course_code": "202108/IT103E",
@@ -13959,7 +14139,7 @@
     },
     {
       "id": "121c7925b6b72e1e",
-      "sl_no": "3243",
+      "sl_no": "3261",
       "question_paper_code": "Data Visualization and Interpretation",
       "course_name": "Data Visualization and Interpretation",
       "course_code": "102003/CS702B",
@@ -14169,7 +14349,7 @@
     },
     {
       "id": "fc355e2cdc4f2863",
-      "sl_no": "3329",
+      "sl_no": "3347",
       "question_paper_code": "Data Warehousing and Data Mining",
       "course_name": "Data Warehousing and Data Mining",
       "course_code": "102008/AD500C",
@@ -14739,7 +14919,7 @@
     },
     {
       "id": "a6cb1ecf291e494b",
-      "sl_no": "2932",
+      "sl_no": "2933",
       "question_paper_code": "Database Management Systems",
       "course_name": "Database Management Systems",
       "course_code": "102905/CS531M",
@@ -14814,7 +14994,7 @@
     },
     {
       "id": "002c334dc266d4da",
-      "sl_no": "2985",
+      "sl_no": "2999",
       "question_paper_code": "Database Management Systems",
       "course_name": "Database Management Systems",
       "course_code": "102903/CO900C",
@@ -14859,7 +15039,7 @@
     },
     {
       "id": "b84eda83c29985fb",
-      "sl_no": "3279",
+      "sl_no": "3297",
       "question_paper_code": "Database Management Systems",
       "course_name": "Database Management Systems",
       "course_code": "102009/CU300E",
@@ -14874,7 +15054,7 @@
     },
     {
       "id": "dd71f59463c08954",
-      "sl_no": "3347",
+      "sl_no": "3375",
       "question_paper_code": "Database Management Systems",
       "course_name": "Database Management Systems",
       "course_code": "102905/CS531M",
@@ -15114,7 +15294,7 @@
     },
     {
       "id": "5178661ff688e2e7",
-      "sl_no": "3200",
+      "sl_no": "3217",
       "question_paper_code": "Deep Learning",
       "course_name": "Deep Learning",
       "course_code": "202107/AD200A",
@@ -15129,7 +15309,7 @@
     },
     {
       "id": "2c19e576316ce640",
-      "sl_no": "3244",
+      "sl_no": "3262",
       "question_paper_code": "Deep Learning",
       "course_name": "Deep Learning",
       "course_code": "102903/CO701B",
@@ -15219,7 +15399,7 @@
     },
     {
       "id": "be81b9d587124c8d",
-      "sl_no": "3140",
+      "sl_no": "3157",
       "question_paper_code": "Deep Learning#",
       "course_name": "Deep Learning#",
       "course_code": "101003/CS801B",
@@ -15234,7 +15414,7 @@
     },
     {
       "id": "c3275f14d8a63533",
-      "sl_no": "3131",
+      "sl_no": "3148",
       "question_paper_code": "Deep Learning#",
       "course_name": "Deep Learning#",
       "course_code": "101008/IT802B",
@@ -15353,8 +15533,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/214127.pdf"
     },
     {
+      "id": "4f50cbb5928bd064",
+      "sl_no": "3002",
+      "question_paper_code": "Design and Analysis of Algorithms",
+      "course_name": "Design and Analysis of Algorithms",
+      "course_code": "102009/CU400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215900.pdf"
+    },
+    {
       "id": "7dbf230f75700f77",
-      "sl_no": "2987",
+      "sl_no": "3001",
       "question_paper_code": "Design and Analysis of Algorithms",
       "course_name": "Design and Analysis of Algorithms",
       "course_code": "102009/CU400A",
@@ -15789,7 +15984,7 @@
     },
     {
       "id": "de6c6a2d4756a51c",
-      "sl_no": "3304",
+      "sl_no": "3322",
       "question_paper_code": "Design of Concrete Structures",
       "course_name": "Design of Concrete Structures",
       "course_code": "102007/CE500C",
@@ -15924,7 +16119,7 @@
     },
     {
       "id": "0763fbf10d711fc1",
-      "sl_no": "3062",
+      "sl_no": "3079",
       "question_paper_code": "Design of Hydraulic Structures",
       "course_name": "Design of Hydraulic Structures",
       "course_code": "102007/CE600B",
@@ -16119,7 +16314,7 @@
     },
     {
       "id": "74bd36146638132a",
-      "sl_no": "3341",
+      "sl_no": "3359",
       "question_paper_code": "Design of Machine Elements",
       "course_name": "Design of Machine Elements",
       "course_code": "102006/ME500C",
@@ -16239,7 +16434,7 @@
     },
     {
       "id": "17967c137d9e8852",
-      "sl_no": "3063",
+      "sl_no": "3080",
       "question_paper_code": "Design of Steel Structures",
       "course_name": "Design of Steel Structures",
       "course_code": "102007/CE600C",
@@ -16254,7 +16449,7 @@
     },
     {
       "id": "f3ce96da41867e18",
-      "sl_no": "3064",
+      "sl_no": "3081",
       "question_paper_code": "Design of Steel Structures",
       "course_name": "Design of Steel Structures",
       "course_code": "102007/CE600C",
@@ -16269,7 +16464,7 @@
     },
     {
       "id": "39adc87b72ba2a9c",
-      "sl_no": "3123",
+      "sl_no": "3140",
       "question_paper_code": "Design of Transmission Elements",
       "course_name": "Design of Transmission Elements",
       "course_code": "102006/ME600D",
@@ -16284,7 +16479,7 @@
     },
     {
       "id": "79a97bb80772aa8c",
-      "sl_no": "3122",
+      "sl_no": "3139",
       "question_paper_code": "Design of Transmission Elements",
       "course_name": "Design of Transmission Elements",
       "course_code": "102006/ME600D",
@@ -16344,7 +16539,7 @@
     },
     {
       "id": "bf0fced4ad1212d8",
-      "sl_no": "2991",
+      "sl_no": "3007",
       "question_paper_code": "Design Thinking",
       "course_name": "Design Thinking",
       "course_code": "102009/CU400F",
@@ -16359,7 +16554,7 @@
     },
     {
       "id": "2dc9cb13b208aa3c",
-      "sl_no": "3128",
+      "sl_no": "3145",
       "question_paper_code": "Digital Design Verification Techniques",
       "course_name": "Digital Design Verification Techniques",
       "course_code": "102802/CO601E",
@@ -16374,7 +16569,7 @@
     },
     {
       "id": "9da587533f12569b",
-      "sl_no": "3129",
+      "sl_no": "3146",
       "question_paper_code": "Digital Design Verification Techniques",
       "course_name": "Digital Design Verification Techniques",
       "course_code": "102802/CO601E",
@@ -16569,7 +16764,7 @@
     },
     {
       "id": "6545d804532fd4e8",
-      "sl_no": "2979",
+      "sl_no": "2990",
       "question_paper_code": "Digital Electronics",
       "course_name": "Digital Electronics",
       "course_code": "102005/EE400A",
@@ -16581,6 +16776,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S4 Btech Regular (2024 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215905.pdf"
+    },
+    {
+      "id": "282592fd8d2b9c85",
+      "sl_no": "2991",
+      "question_paper_code": "Digital Electronics",
+      "course_name": "Digital Electronics",
+      "course_code": "102005/EE400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215906.pdf"
     },
     {
       "id": "399b534f1a2b9422",
@@ -16614,7 +16824,7 @@
     },
     {
       "id": "24a36af7390718bb",
-      "sl_no": "3101",
+      "sl_no": "3118",
       "question_paper_code": "Digital Image Processing",
       "course_name": "Digital Image Processing",
       "course_code": "102001/EC606E",
@@ -16629,7 +16839,7 @@
     },
     {
       "id": "8f39adacdb898a49",
-      "sl_no": "3102",
+      "sl_no": "3119",
       "question_paper_code": "Digital Image Processing",
       "course_name": "Digital Image Processing",
       "course_code": "102001/EC606E",
@@ -16734,7 +16944,7 @@
     },
     {
       "id": "e191f12cf0713310",
-      "sl_no": "3245",
+      "sl_no": "3263",
       "question_paper_code": "Digital Image Processing Techniques",
       "course_name": "Digital Image Processing Techniques",
       "course_code": "102903/CO702B",
@@ -17184,7 +17394,7 @@
     },
     {
       "id": "0d6602dfda0d7cab",
-      "sl_no": "3319",
+      "sl_no": "3337",
       "question_paper_code": "Digital Signal Processing",
       "course_name": "Digital Signal Processing",
       "course_code": "102001/EC500A",
@@ -17213,8 +17423,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/212793.pdf"
     },
     {
+      "id": "34e7ab56265a5ad1",
+      "sl_no": "3367",
+      "question_paper_code": "DIGITAL SIMULATION",
+      "course_name": "DIGITAL SIMULATION",
+      "course_code": "102005/EE500H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217020.pdf"
+    },
+    {
       "id": "dd690f68fb34fca7",
-      "sl_no": "2924",
+      "sl_no": "2925",
       "question_paper_code": "DIGITAL SIMULATION",
       "course_name": "DIGITAL SIMULATION",
       "course_code": "102005/EE500H",
@@ -17574,7 +17799,7 @@
     },
     {
       "id": "fa14e8b46467cc85",
-      "sl_no": "3241",
+      "sl_no": "3259",
       "question_paper_code": "Disaster Management",
       "course_name": "Disaster Management",
       "course_code": "102909/CO702G",
@@ -17994,7 +18219,7 @@
     },
     {
       "id": "3f0b36f58a251e04",
-      "sl_no": "3274",
+      "sl_no": "3292",
       "question_paper_code": "Discrete Mathematics",
       "course_name": "Discrete Mathematics",
       "course_code": "102903/MA300C",
@@ -18009,7 +18234,7 @@
     },
     {
       "id": "6a6719755a662677",
-      "sl_no": "3360",
+      "sl_no": "3390",
       "question_paper_code": "Discrete Mathematics",
       "course_name": "Discrete Mathematics",
       "course_code": "102009/MA100A",
@@ -18039,7 +18264,7 @@
     },
     {
       "id": "b9ef9895092ef225",
-      "sl_no": "3298",
+      "sl_no": "3316",
       "question_paper_code": "Discrete Time Signal Processing",
       "course_name": "Discrete Time Signal Processing",
       "course_code": "102002/AE500B",
@@ -18174,7 +18399,7 @@
     },
     {
       "id": "3ac33d3f945ec5e8",
-      "sl_no": "3031",
+      "sl_no": "3048",
       "question_paper_code": "Distributed Computing",
       "course_name": "Distributed Computing",
       "course_code": "101003/CS800A",
@@ -18189,7 +18414,7 @@
     },
     {
       "id": "d12866db1ac8d44b",
-      "sl_no": "3032",
+      "sl_no": "3049",
       "question_paper_code": "Distributed Computing",
       "course_name": "Distributed Computing",
       "course_code": "101003/CS800A",
@@ -18354,7 +18579,7 @@
     },
     {
       "id": "716a5fca0a60c281",
-      "sl_no": "3119",
+      "sl_no": "3136",
       "question_paper_code": "Dynamics of Machines",
       "course_name": "Dynamics of Machines",
       "course_code": "102006/ME600B",
@@ -18369,7 +18594,7 @@
     },
     {
       "id": "0ee711b5ea2205be",
-      "sl_no": "3118",
+      "sl_no": "3135",
       "question_paper_code": "Dynamics of Machines",
       "course_name": "Dynamics of Machines",
       "course_code": "102006/ME600B",
@@ -18459,7 +18684,7 @@
     },
     {
       "id": "7e2ad0798f55662c",
-      "sl_no": "3170",
+      "sl_no": "3187",
       "question_paper_code": "Electric and Hybrid Vehicles#",
       "course_name": "Electric and Hybrid Vehicles#",
       "course_code": "101005/EE801D",
@@ -18504,7 +18729,7 @@
     },
     {
       "id": "2a2573059473932a",
-      "sl_no": "3260",
+      "sl_no": "3278",
       "question_paper_code": "Electric Drives",
       "course_name": "Electric Drives",
       "course_code": "102005/EE702A",
@@ -18789,7 +19014,7 @@
     },
     {
       "id": "7d603b20f23a8ac0",
-      "sl_no": "3221",
+      "sl_no": "3239",
       "question_paper_code": "Electric Vehicles",
       "course_name": "Electric Vehicles",
       "course_code": "102908/EE701C",
@@ -18819,7 +19044,7 @@
     },
     {
       "id": "c489786dd32a62e5",
-      "sl_no": "2981",
+      "sl_no": "2993",
       "question_paper_code": "Electrical Machine 1",
       "course_name": "Electrical Machine 1",
       "course_code": "102005/EE400D",
@@ -18849,7 +19074,7 @@
     },
     {
       "id": "f81d34f1ea5ad89e",
-      "sl_no": "3317",
+      "sl_no": "3335",
       "question_paper_code": "Electrical Machines II",
       "course_name": "Electrical Machines II",
       "course_code": "102005/EE500C",
@@ -18924,7 +19149,7 @@
     },
     {
       "id": "5a2cc5100a39d8fb",
-      "sl_no": "3281",
+      "sl_no": "3299",
       "question_paper_code": "Electrical Measurements and Measuring Instruments",
       "course_name": "Electrical Measurements and Measuring Instruments",
       "course_code": "102005/EE300D",
@@ -18939,7 +19164,7 @@
     },
     {
       "id": "187d8eeffad7c037",
-      "sl_no": "3108",
+      "sl_no": "3125",
       "question_paper_code": "Electrical System Design",
       "course_name": "Electrical System Design",
       "course_code": "102005/EE600D",
@@ -18954,7 +19179,7 @@
     },
     {
       "id": "fb9f44f7afa64d9c",
-      "sl_no": "3109",
+      "sl_no": "3126",
       "question_paper_code": "Electrical System Design",
       "course_name": "Electrical System Design",
       "course_code": "102005/EE600D",
@@ -19044,7 +19269,7 @@
     },
     {
       "id": "4a854b79486cc9fc",
-      "sl_no": "3162",
+      "sl_no": "3179",
       "question_paper_code": "Electrical System Design and Estimation",
       "course_name": "Electrical System Design and Estimation",
       "course_code": "101005/EE800A",
@@ -19284,7 +19509,7 @@
     },
     {
       "id": "94c2318e4738d0c2",
-      "sl_no": "2980",
+      "sl_no": "2992",
       "question_paper_code": "Electromagnetic Theory",
       "course_name": "Electromagnetic Theory",
       "course_code": "102005/EE400C",
@@ -19464,7 +19689,7 @@
     },
     {
       "id": "83184a1dd0bb5194",
-      "sl_no": "3265",
+      "sl_no": "3283",
       "question_paper_code": "Electronics Devices and Circuits",
       "course_name": "Electronics Devices and Circuits",
       "course_code": "102002/AE300D",
@@ -19509,7 +19734,7 @@
     },
     {
       "id": "5516545872672543",
-      "sl_no": "3239",
+      "sl_no": "3257",
       "question_paper_code": "Embedded system",
       "course_name": "Embedded system",
       "course_code": "102907/EC703C",
@@ -19554,7 +19779,7 @@
     },
     {
       "id": "8c1248ab285a836c",
-      "sl_no": "2916",
+      "sl_no": "2917",
       "question_paper_code": "Embedded System Design#",
       "course_name": "Embedded System Design#",
       "course_code": "202105/EC301A",
@@ -19569,7 +19794,7 @@
     },
     {
       "id": "d52ed7467bf693d8",
-      "sl_no": "3365",
+      "sl_no": "3397",
       "question_paper_code": "Embedded System Design#",
       "course_name": "Embedded System Design#",
       "course_code": "202105/EC301A",
@@ -19719,7 +19944,7 @@
     },
     {
       "id": "6d6d1cc66605bc46",
-      "sl_no": "3126",
+      "sl_no": "3143",
       "question_paper_code": "Emerging Automotive Technologies",
       "course_name": "Emerging Automotive Technologies",
       "course_code": "102006/ME604E",
@@ -19734,7 +19959,7 @@
     },
     {
       "id": "a3668f484219fa39",
-      "sl_no": "3127",
+      "sl_no": "3144",
       "question_paper_code": "Emerging Automotive Technologies",
       "course_name": "Emerging Automotive Technologies",
       "course_code": "102006/ME604E",
@@ -19749,7 +19974,7 @@
     },
     {
       "id": "75e340f55d1c36c7",
-      "sl_no": "3259",
+      "sl_no": "3277",
       "question_paper_code": "Energy management",
       "course_name": "Energy management",
       "course_code": "102005/EE701A",
@@ -19809,7 +20034,7 @@
     },
     {
       "id": "037519905dc8c4df",
-      "sl_no": "3164",
+      "sl_no": "3181",
       "question_paper_code": "Energy Management#",
       "course_name": "Energy Management#",
       "course_code": "101005/EE802B",
@@ -19824,7 +20049,7 @@
     },
     {
       "id": "5d02d8bf0b554cc3",
-      "sl_no": "3165",
+      "sl_no": "3182",
       "question_paper_code": "Energy Management#",
       "course_name": "Energy Management#",
       "course_code": "101005/EE802B",
@@ -19839,7 +20064,7 @@
     },
     {
       "id": "473a828356b33959",
-      "sl_no": "2934",
+      "sl_no": "2935",
       "question_paper_code": "Energy Resources, Economics and Sustainability",
       "course_name": "Energy Resources, Economics and Sustainability",
       "course_code": "102907/EE531M",
@@ -19854,7 +20079,7 @@
     },
     {
       "id": "297ffcbfda2ce4cf",
-      "sl_no": "3349",
+      "sl_no": "3377",
       "question_paper_code": "Energy Resources, Economics and Sustainability",
       "course_name": "Energy Resources, Economics and Sustainability",
       "course_code": "102907/EE531M",
@@ -19944,7 +20169,7 @@
     },
     {
       "id": "89944a586f6a7f3e",
-      "sl_no": "3171",
+      "sl_no": "3188",
       "question_paper_code": "Energy Storage Systems#",
       "course_name": "Energy Storage Systems#",
       "course_code": "101005/EE801D",
@@ -20544,7 +20769,7 @@
     },
     {
       "id": "992478696c1e3c65",
-      "sl_no": "2946",
+      "sl_no": "2948",
       "question_paper_code": "Engineering Chemistry",
       "course_name": "Engineering Chemistry",
       "course_code": "102908/CH900A",
@@ -20559,7 +20784,7 @@
     },
     {
       "id": "d2b82774316ec848",
-      "sl_no": "2947",
+      "sl_no": "2949",
       "question_paper_code": "Engineering Chemistry",
       "course_name": "Engineering Chemistry",
       "course_code": "102908/CH900A",
@@ -20589,7 +20814,7 @@
     },
     {
       "id": "2a8c8fa4db6b3517",
-      "sl_no": "3353",
+      "sl_no": "3381",
       "question_paper_code": "Engineering Chemistry",
       "course_name": "Engineering Chemistry",
       "course_code": "102908/CH900A",
@@ -20604,7 +20829,7 @@
     },
     {
       "id": "adf0f92f6a0cc76b",
-      "sl_no": "3232",
+      "sl_no": "3250",
       "question_paper_code": "Engineering Ethics",
       "course_name": "Engineering Ethics",
       "course_code": "102909/CO902D",
@@ -21264,7 +21489,7 @@
     },
     {
       "id": "5fc7796836a82929",
-      "sl_no": "2943",
+      "sl_no": "2944",
       "question_paper_code": "Engineering Graphics",
       "course_name": "Engineering Graphics",
       "course_code": "102908/ME900D",
@@ -21276,6 +21501,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S2 Btech Regular (2025 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215845.pdf"
+    },
+    {
+      "id": "bc1f59f699b727a1",
+      "sl_no": "2945",
+      "question_paper_code": "Engineering Graphics",
+      "course_name": "Engineering Graphics",
+      "course_code": "102908/ME900D",
+      "actual_subject_code": null,
+      "semester": "S2",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S2 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215846.pdf"
     },
     {
       "id": "ae6711efe5e87caa",
@@ -21294,7 +21534,7 @@
     },
     {
       "id": "131cbbe3a4db4f67",
-      "sl_no": "3357",
+      "sl_no": "3386",
       "question_paper_code": "Engineering Graphics",
       "course_name": "Engineering Graphics",
       "course_code": "102908/ME900D",
@@ -21699,7 +21939,7 @@
     },
     {
       "id": "cc7733ea42bb605a",
-      "sl_no": "2952",
+      "sl_no": "2955",
       "question_paper_code": "Engineering Mechanics",
       "course_name": "Engineering Mechanics",
       "course_code": "102903/CE200C",
@@ -22209,7 +22449,7 @@
     },
     {
       "id": "ccaa2bc38fd54426",
-      "sl_no": "2940",
+      "sl_no": "2941",
       "question_paper_code": "Engineering Physics A",
       "course_name": "Engineering Physics A",
       "course_code": "102906/PH900A",
@@ -22224,7 +22464,7 @@
     },
     {
       "id": "27db4bd001100505",
-      "sl_no": "2939",
+      "sl_no": "2940",
       "question_paper_code": "Engineering Physics A",
       "course_name": "Engineering Physics A",
       "course_code": "102906/PH900A",
@@ -22254,7 +22494,7 @@
     },
     {
       "id": "c76c749490d17bbb",
-      "sl_no": "3358",
+      "sl_no": "3388",
       "question_paper_code": "Engineering Physics A",
       "course_name": "Engineering Physics A",
       "course_code": "102906/PH900A",
@@ -22524,7 +22764,7 @@
     },
     {
       "id": "44d5e73790ae33e8",
-      "sl_no": "3356",
+      "sl_no": "3385",
       "question_paper_code": "Engineering Physics B",
       "course_name": "Engineering Physics B",
       "course_code": "102902/PH900A",
@@ -22779,7 +23019,7 @@
     },
     {
       "id": "78491b51bb5dcdfc",
-      "sl_no": "3287",
+      "sl_no": "3305",
       "question_paper_code": "Engineering Thermodynamics",
       "course_name": "Engineering Thermodynamics",
       "course_code": "102006/ME300C",
@@ -22884,7 +23124,7 @@
     },
     {
       "id": "bf89e907c4a2b53a",
-      "sl_no": "3152",
+      "sl_no": "3169",
       "question_paper_code": "Enterprise Systems#",
       "course_name": "Enterprise Systems#",
       "course_code": "101009/IT802E",
@@ -22959,7 +23199,7 @@
     },
     {
       "id": "ec32e10e005ccb26",
-      "sl_no": "3157",
+      "sl_no": "3174",
       "question_paper_code": "Entrepreneurship#",
       "course_name": "Entrepreneurship#",
       "course_code": "101001/EC807B",
@@ -23109,7 +23349,7 @@
     },
     {
       "id": "189d5881ab7cf775",
-      "sl_no": "3061",
+      "sl_no": "3078",
       "question_paper_code": "Environmental Engineering and Experimental Practices",
       "course_name": "Environmental Engineering and Experimental Practices",
       "course_code": "102007/CE600A",
@@ -23364,7 +23604,7 @@
     },
     {
       "id": "833e2d2244a15772",
-      "sl_no": "3250",
+      "sl_no": "3268",
       "question_paper_code": "Ethics and Society",
       "course_name": "Ethics and Society",
       "course_code": "102909/EN901D",
@@ -23454,7 +23694,7 @@
     },
     {
       "id": "4c4cfeb2994bd72e",
-      "sl_no": "2989",
+      "sl_no": "3005",
       "question_paper_code": "Financial and Cost Accounting",
       "course_name": "Financial and Cost Accounting",
       "course_code": "102009/CU400C",
@@ -23469,7 +23709,7 @@
     },
     {
       "id": "62d5392f0872268c",
-      "sl_no": "3228",
+      "sl_no": "3246",
       "question_paper_code": "Financial Economics",
       "course_name": "Financial Economics",
       "course_code": "102908/ES901D",
@@ -23529,7 +23769,7 @@
     },
     {
       "id": "415fa514328c8db2",
-      "sl_no": "3333",
+      "sl_no": "3351",
       "question_paper_code": "Financial Management",
       "course_name": "Financial Management",
       "course_code": "102009/CU500B",
@@ -23544,7 +23784,7 @@
     },
     {
       "id": "4284b94fe6128f06",
-      "sl_no": "3233",
+      "sl_no": "3251",
       "question_paper_code": "Financial Planning",
       "course_name": "Financial Planning",
       "course_code": "102909/ES701G",
@@ -23559,7 +23799,7 @@
     },
     {
       "id": "3d9f8bd781909205",
-      "sl_no": "3366",
+      "sl_no": "3398",
       "question_paper_code": "Finite Element Method",
       "course_name": "Finite Element Method",
       "course_code": "102006/ME702A",
@@ -23814,7 +24054,7 @@
     },
     {
       "id": "5cd913ec2eefd769",
-      "sl_no": "3269",
+      "sl_no": "3287",
       "question_paper_code": "Fluid Mechanics",
       "course_name": "Fluid Mechanics",
       "course_code": "102007/CE300D",
@@ -24129,7 +24369,7 @@
     },
     {
       "id": "bdb0c88c8e63cb9c",
-      "sl_no": "3278",
+      "sl_no": "3296",
       "question_paper_code": "Formal Language and Automata Theory",
       "course_name": "Formal Language and Automata Theory",
       "course_code": "102009/CU300D",
@@ -24564,7 +24804,7 @@
     },
     {
       "id": "42da1a8bbedc5f59",
-      "sl_no": "3196",
+      "sl_no": "3213",
       "question_paper_code": "Foundations of Data science",
       "course_name": "Foundations of Data science",
       "course_code": "202105/EC200A",
@@ -24714,7 +24954,7 @@
     },
     {
       "id": "99ddf83996add116",
-      "sl_no": "3374",
+      "sl_no": "3408",
       "question_paper_code": "FPGA Based System Design",
       "course_name": "FPGA Based System Design",
       "course_code": "202105/EC100C",
@@ -24849,7 +25089,7 @@
     },
     {
       "id": "79155c4887fb8722",
-      "sl_no": "3067",
+      "sl_no": "3084",
       "question_paper_code": "Functional Design of Buildings",
       "course_name": "Functional Design of Buildings",
       "course_code": "102007/CE602E",
@@ -24969,7 +25209,7 @@
     },
     {
       "id": "ee15d4f2a60d253c",
-      "sl_no": "3209",
+      "sl_no": "3227",
       "question_paper_code": "Fundamentals of Artificial Intelligence",
       "course_name": "Fundamentals of Artificial Intelligence",
       "course_code": "102905/CO631M",
@@ -24984,7 +25224,7 @@
     },
     {
       "id": "51201874681b3fcc",
-      "sl_no": "2929",
+      "sl_no": "2930",
       "question_paper_code": "Fundamentals of Artificial Intelligence",
       "course_name": "Fundamentals of Artificial Intelligence",
       "course_code": "102908/AE531M",
@@ -24999,7 +25239,7 @@
     },
     {
       "id": "bb8163e552621be3",
-      "sl_no": "3344",
+      "sl_no": "3372",
       "question_paper_code": "Fundamentals of Artificial Intelligence",
       "course_name": "Fundamentals of Artificial Intelligence",
       "course_code": "102908/AE531M",
@@ -25014,7 +25254,7 @@
     },
     {
       "id": "8055390e02a64ccd",
-      "sl_no": "3059",
+      "sl_no": "3076",
       "question_paper_code": "Fundamentals of Autonomous System",
       "course_name": "Fundamentals of Autonomous System",
       "course_code": "102008/AD601E",
@@ -25194,7 +25434,7 @@
     },
     {
       "id": "c91ea086d57c7341",
-      "sl_no": "3362",
+      "sl_no": "3392",
       "question_paper_code": "Fundamentals of Computer Science",
       "course_name": "Fundamentals of Computer Science",
       "course_code": "102009/CU100C",
@@ -25344,7 +25584,7 @@
     },
     {
       "id": "7136b1e43b8b75c5",
-      "sl_no": "2960",
+      "sl_no": "2965",
       "question_paper_code": "Fundamentals of Economics",
       "course_name": "Fundamentals of Economics",
       "course_code": "102009/ES200E",
@@ -25359,7 +25599,7 @@
     },
     {
       "id": "80efed02527e8048",
-      "sl_no": "3238",
+      "sl_no": "3256",
       "question_paper_code": "Fundamentals of IoT",
       "course_name": "Fundamentals of IoT",
       "course_code": "102907/EC701C",
@@ -25449,7 +25689,7 @@
     },
     {
       "id": "165319688b7aa80a",
-      "sl_no": "3334",
+      "sl_no": "3352",
       "question_paper_code": "Fundamentals of Management",
       "course_name": "Fundamentals of Management",
       "course_code": "102009/CU500C",
@@ -25524,7 +25764,7 @@
     },
     {
       "id": "3de54cb20686e313",
-      "sl_no": "3142",
+      "sl_no": "3159",
       "question_paper_code": "Fuzzy Set Theory and Applications#",
       "course_name": "Fuzzy Set Theory and Applications#",
       "course_code": "101003/MA805B",
@@ -25539,7 +25779,7 @@
     },
     {
       "id": "bc3e37843347d5fc",
-      "sl_no": "3141",
+      "sl_no": "3158",
       "question_paper_code": "Fuzzy Set Theory and Applications#",
       "course_name": "Fuzzy Set Theory and Applications#",
       "course_code": "101003/MA805B",
@@ -25629,7 +25869,7 @@
     },
     {
       "id": "4032e073f93987b9",
-      "sl_no": "3081",
+      "sl_no": "3098",
       "question_paper_code": "Fuzzy Sets and Applications",
       "course_name": "Fuzzy Sets and Applications",
       "course_code": "102902/MA601E",
@@ -25644,7 +25884,7 @@
     },
     {
       "id": "b68a3584e7d862c1",
-      "sl_no": "3080",
+      "sl_no": "3097",
       "question_paper_code": "Fuzzy Sets and Applications",
       "course_name": "Fuzzy Sets and Applications",
       "course_code": "102902/MA601E",
@@ -25809,7 +26049,7 @@
     },
     {
       "id": "46822648b3497768",
-      "sl_no": "3191",
+      "sl_no": "3208",
       "question_paper_code": "Generative AI and Prompt Engineering",
       "course_name": "Generative AI and Prompt Engineering",
       "course_code": "202903/CO203D",
@@ -25899,7 +26139,7 @@
     },
     {
       "id": "52a039bc4148fce0",
-      "sl_no": "3025",
+      "sl_no": "3042",
       "question_paper_code": "Geoenvironmental Engineering#",
       "course_name": "Geoenvironmental Engineering#",
       "course_code": "101007/CE802B",
@@ -25959,7 +26199,7 @@
     },
     {
       "id": "0872a61efda5ecbb",
-      "sl_no": "3271",
+      "sl_no": "3289",
       "question_paper_code": "Geomatics and Surverying Practices",
       "course_name": "Geomatics and Surverying Practices",
       "course_code": "102007/CE300A",
@@ -25974,7 +26214,7 @@
     },
     {
       "id": "2c86581fb1fd6a27",
-      "sl_no": "3237",
+      "sl_no": "3255",
       "question_paper_code": "Geosynthetics and Reinforced Soil Structures",
       "course_name": "Geosynthetics and Reinforced Soil Structures",
       "course_code": "102007/CE705B",
@@ -26004,7 +26244,7 @@
     },
     {
       "id": "d84c0df2479dd73b",
-      "sl_no": "3303",
+      "sl_no": "3321",
       "question_paper_code": "Geotechnical Engineering I",
       "course_name": "Geotechnical Engineering I",
       "course_code": "102007/CE500B",
@@ -26019,7 +26259,7 @@
     },
     {
       "id": "1ebaa539b23f4fc2",
-      "sl_no": "3065",
+      "sl_no": "3082",
       "question_paper_code": "Geotechnical Engineering II",
       "course_name": "Geotechnical Engineering II",
       "course_code": "102007/CE600D",
@@ -26034,7 +26274,7 @@
     },
     {
       "id": "70887990dac6d195",
-      "sl_no": "3066",
+      "sl_no": "3083",
       "question_paper_code": "Geotechnical Engineering II",
       "course_name": "Geotechnical Engineering II",
       "course_code": "102007/CE600D",
@@ -26559,7 +26799,7 @@
     },
     {
       "id": "6609ab91e0c450d1",
-      "sl_no": "3230",
+      "sl_no": "3248",
       "question_paper_code": "Green Economy and Resource Management",
       "course_name": "Green Economy and Resource Management",
       "course_code": "102908/ES903D",
@@ -26589,7 +26829,7 @@
     },
     {
       "id": "667cab4de4756478",
-      "sl_no": "3235",
+      "sl_no": "3253",
       "question_paper_code": "Ground Improvement Techniques",
       "course_name": "Ground Improvement Techniques",
       "course_code": "102007/CE704A",
@@ -26663,8 +26903,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/213508.pdf"
     },
     {
+      "id": "ae849ec7a589c9ef",
+      "sl_no": "3368",
+      "question_paper_code": "GROUND WATER HYDROLOGY",
+      "course_name": "GROUND WATER HYDROLOGY",
+      "course_code": "102007/CE503H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217023.pdf"
+    },
+    {
       "id": "9e9ef1952009a5d9",
-      "sl_no": "2925",
+      "sl_no": "2926",
       "question_paper_code": "GROUND WATER HYDROLOGY",
       "course_name": "GROUND WATER HYDROLOGY",
       "course_code": "102007/CE503H",
@@ -26829,7 +27084,7 @@
     },
     {
       "id": "1230d2f63e87ca91",
-      "sl_no": "3339",
+      "sl_no": "3357",
       "question_paper_code": "Heat and Mass Transfer",
       "course_name": "Heat and Mass Transfer",
       "course_code": "102006/ME500A",
@@ -26844,7 +27099,7 @@
     },
     {
       "id": "9bf92e42ee950c38",
-      "sl_no": "2997",
+      "sl_no": "3014",
       "question_paper_code": "HGIS",
       "course_name": "HGIS",
       "course_code": "102007/CE403H",
@@ -26934,7 +27189,7 @@
     },
     {
       "id": "0c93f8e770d4972d",
-      "sl_no": "3167",
+      "sl_no": "3184",
       "question_paper_code": "High Voltage Direct Current and Facts#",
       "course_name": "High Voltage Direct Current and Facts#",
       "course_code": "101005/EE806C",
@@ -26949,7 +27204,7 @@
     },
     {
       "id": "0f4775e5f6aeba0c",
-      "sl_no": "3166",
+      "sl_no": "3183",
       "question_paper_code": "High Voltage Direct Current and Facts#",
       "course_name": "High Voltage Direct Current and Facts#",
       "course_code": "101005/EE806C",
@@ -27234,7 +27489,7 @@
     },
     {
       "id": "3acdd8dbce8cd5ac",
-      "sl_no": "3306",
+      "sl_no": "3324",
       "question_paper_code": "Hydrology and Water Resources Engineering",
       "course_name": "Hydrology and Water Resources Engineering",
       "course_code": "102007/CE500E",
@@ -27324,7 +27579,7 @@
     },
     {
       "id": "78d630df400e2a43",
-      "sl_no": "3153",
+      "sl_no": "3170",
       "question_paper_code": "Image Processing and Pattern Recognition#",
       "course_name": "Image Processing and Pattern Recognition#",
       "course_code": "101009/IT804E",
@@ -27414,7 +27669,7 @@
     },
     {
       "id": "ef99dd80182b1cdb",
-      "sl_no": "3038",
+      "sl_no": "3055",
       "question_paper_code": "Image Processing Technique#",
       "course_name": "Image Processing Technique#",
       "course_code": "101003/CS803D",
@@ -27429,7 +27684,7 @@
     },
     {
       "id": "3c5fec783374e33d",
-      "sl_no": "3039",
+      "sl_no": "3056",
       "question_paper_code": "Image Processing Technique#",
       "course_name": "Image Processing Technique#",
       "course_code": "101003/CS803D",
@@ -27444,7 +27699,7 @@
     },
     {
       "id": "5a45068e611f82b6",
-      "sl_no": "3212",
+      "sl_no": "3230",
       "question_paper_code": "Implants and Prosthetics Engineering",
       "course_name": "Implants and Prosthetics Engineering",
       "course_code": "102908/EC631M",
@@ -28059,7 +28314,7 @@
     },
     {
       "id": "c98f3f5f7d41eccf",
-      "sl_no": "3300",
+      "sl_no": "3318",
       "question_paper_code": "Industrial Instrumentation",
       "course_name": "Industrial Instrumentation",
       "course_code": "102002/AE500D",
@@ -28074,7 +28329,7 @@
     },
     {
       "id": "237c69467cf33c8a",
-      "sl_no": "3047",
+      "sl_no": "3064",
       "question_paper_code": "Industrial Power Electronics",
       "course_name": "Industrial Power Electronics",
       "course_code": "102002/AE600C",
@@ -28089,7 +28344,7 @@
     },
     {
       "id": "0deff74ef7a55038",
-      "sl_no": "3046",
+      "sl_no": "3063",
       "question_paper_code": "Industrial Power Electronics",
       "course_name": "Industrial Power Electronics",
       "course_code": "102002/AE600C",
@@ -28119,7 +28374,7 @@
     },
     {
       "id": "957429d06014c822",
-      "sl_no": "3296",
+      "sl_no": "3314",
       "question_paper_code": "Industrial Safety",
       "course_name": "Industrial Safety",
       "course_code": "102909/CO701G",
@@ -28434,7 +28689,7 @@
     },
     {
       "id": "824cb5655a885ec3",
-      "sl_no": "2986",
+      "sl_no": "3000",
       "question_paper_code": "Inferential Statistics",
       "course_name": "Inferential Statistics",
       "course_code": "101008/MA400A",
@@ -28509,7 +28764,7 @@
     },
     {
       "id": "0ce6a5c346babe2b",
-      "sl_no": "3085",
+      "sl_no": "3102",
       "question_paper_code": "Information Security",
       "course_name": "Information Security",
       "course_code": "102009/CU600C",
@@ -28524,7 +28779,7 @@
     },
     {
       "id": "823f21a53cecd1de",
-      "sl_no": "3086",
+      "sl_no": "3103",
       "question_paper_code": "Information Security",
       "course_name": "Information Security",
       "course_code": "102009/CU600C",
@@ -28569,7 +28824,7 @@
     },
     {
       "id": "3c8026ef97a1234f",
-      "sl_no": "3194",
+      "sl_no": "3211",
       "question_paper_code": "Information Security Concepts",
       "course_name": "Information Security Concepts",
       "course_code": "202102/CS200B",
@@ -28734,7 +28989,7 @@
     },
     {
       "id": "98a296f0f8c83be6",
-      "sl_no": "3096",
+      "sl_no": "3113",
       "question_paper_code": "Information Theory and Coding",
       "course_name": "Information Theory and Coding",
       "course_code": "102001/EC600C",
@@ -28749,7 +29004,7 @@
     },
     {
       "id": "b150ea7bbda4a7bc",
-      "sl_no": "3095",
+      "sl_no": "3112",
       "question_paper_code": "Information Theory and Coding",
       "course_name": "Information Theory and Coding",
       "course_code": "102001/EC600C",
@@ -28779,7 +29034,7 @@
     },
     {
       "id": "a987365562371327",
-      "sl_no": "3023",
+      "sl_no": "3040",
       "question_paper_code": "Instrumentation and Control for Petrochemical Industries#",
       "course_name": "Instrumentation and Control for Petrochemical Industries#",
       "course_code": "101002/AE804D",
@@ -28808,6 +29063,21 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/213446.pdf"
     },
     {
+      "id": "ba68c08cd8bd968e",
+      "sl_no": "3369",
+      "question_paper_code": "INTELLIGENT INSTRUMENTATION",
+      "course_name": "INTELLIGENT INSTRUMENTATION",
+      "course_code": "102002/AE501H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217024.pdf"
+    },
+    {
       "id": "a89fe31ccb139dc8",
       "sl_no": "2850",
       "question_paper_code": "Internet of Things",
@@ -28824,7 +29094,7 @@
     },
     {
       "id": "168584a773694ece",
-      "sl_no": "3301",
+      "sl_no": "3319",
       "question_paper_code": "Internet of Things",
       "course_name": "Internet of Things",
       "course_code": "102002/AE500E",
@@ -28944,7 +29214,7 @@
     },
     {
       "id": "f3ab6c9b26750b59",
-      "sl_no": "3175",
+      "sl_no": "3192",
       "question_paper_code": "Internet of Things#",
       "course_name": "Internet of Things#",
       "course_code": "101004/IT802C",
@@ -28959,7 +29229,7 @@
     },
     {
       "id": "512deb7df190a31f",
-      "sl_no": "3160",
+      "sl_no": "3177",
       "question_paper_code": "Internet of Things#",
       "course_name": "Internet of Things#",
       "course_code": "101001/EC805D",
@@ -29094,7 +29364,7 @@
     },
     {
       "id": "e0cc88ee4be71cb9",
-      "sl_no": "3188",
+      "sl_no": "3205",
       "question_paper_code": "Internetworking with TCP/IP",
       "course_name": "Internetworking with TCP/IP",
       "course_code": "102004/IT600A",
@@ -29214,7 +29484,7 @@
     },
     {
       "id": "74f557f1539c0b8d",
-      "sl_no": "3359",
+      "sl_no": "3389",
       "question_paper_code": "Introduction to C Programming",
       "course_name": "Introduction to C Programming",
       "course_code": "102903/CO100F",
@@ -29408,8 +29678,38 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215491.pdf"
     },
     {
+      "id": "36c4cc4ad7ff98c2",
+      "sl_no": "3387",
+      "question_paper_code": "Introduction to Civil and Mechanical Engineering",
+      "course_name": "Introduction to Civil and Mechanical Engineering",
+      "course_code": "102902/CO100E_Civil",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 Btech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216905.pdf"
+    },
+    {
+      "id": "903a344ddf180b4c",
+      "sl_no": "3394",
+      "question_paper_code": "Introduction to Civil and Mechanical Engineering",
+      "course_name": "Introduction to Civil and Mechanical Engineering",
+      "course_code": "102902/CO100E_Mechanical",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 Btech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216908.pdf"
+    },
+    {
       "id": "9009f7e0cad9b0db",
-      "sl_no": "3293",
+      "sl_no": "3311",
       "question_paper_code": "Introduction to Cryogenic Systems",
       "course_name": "Introduction to Cryogenic Systems",
       "course_code": "102006/ME701B",
@@ -29424,7 +29724,7 @@
     },
     {
       "id": "45c6a1f176cb7dea",
-      "sl_no": "3187",
+      "sl_no": "3204",
       "question_paper_code": "Introduction to deep learning and artificial neural networks",
       "course_name": "Introduction to deep learning and artificial neural networks",
       "course_code": "102002/AE601H",
@@ -29574,7 +29874,7 @@
     },
     {
       "id": "957c8cc7076d9fd4",
-      "sl_no": "2918",
+      "sl_no": "2919",
       "question_paper_code": "Introduction to Electrical and Electronics Engineering",
       "course_name": "Introduction to Electrical and Electronics Engineering",
       "course_code": "102906/CO100E_Electronics",
@@ -29604,7 +29904,7 @@
     },
     {
       "id": "966c76987da3d0b8",
-      "sl_no": "2917",
+      "sl_no": "2918",
       "question_paper_code": "Introduction to Electrical and Electronics Engineering",
       "course_name": "Introduction to Electrical and Electronics Engineering",
       "course_code": "102906/CO100E_Electronics",
@@ -29618,8 +29918,38 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215407.pdf"
     },
     {
+      "id": "476891761f76a023",
+      "sl_no": "3399",
+      "question_paper_code": "Introduction to Electrical and Electronics Engineering",
+      "course_name": "Introduction to Electrical and Electronics Engineering",
+      "course_code": "102906/CO100E_Electronics",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 Btech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216900.pdf"
+    },
+    {
+      "id": "f2c066672b7c9162",
+      "sl_no": "3384",
+      "question_paper_code": "Introduction to Electrical and Electronics Engineering",
+      "course_name": "Introduction to Electrical and Electronics Engineering",
+      "course_code": "102906/CO100E_Electrical",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 Btech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216913.pdf"
+    },
+    {
       "id": "c86c01ffdcaf2cc9",
-      "sl_no": "3111",
+      "sl_no": "3128",
       "question_paper_code": "Introduction to Electrical Vehicles",
       "course_name": "Introduction to Electrical Vehicles",
       "course_code": "102005/EE603E",
@@ -29634,7 +29964,7 @@
     },
     {
       "id": "25b0554ab08fcc96",
-      "sl_no": "3112",
+      "sl_no": "3129",
       "question_paper_code": "Introduction to Electrical Vehicles",
       "course_name": "Introduction to Electrical Vehicles",
       "course_code": "102005/EE603E",
@@ -29664,7 +29994,7 @@
     },
     {
       "id": "f2c62e108e836841",
-      "sl_no": "3010",
+      "sl_no": "3027",
       "question_paper_code": "INTRODUCTION TO INDUSTRIAL AUTOMATION",
       "course_name": "INTRODUCTION TO INDUSTRIAL AUTOMATION",
       "course_code": "102908/AE401M",
@@ -29709,7 +30039,7 @@
     },
     {
       "id": "6135a57ffe056f40",
-      "sl_no": "3011",
+      "sl_no": "3028",
       "question_paper_code": "INTRODUCTION TO INDUSTRIAL AUTOMATION",
       "course_name": "INTRODUCTION TO INDUSTRIAL AUTOMATION",
       "course_code": "102908/AE401M",
@@ -29739,7 +30069,7 @@
     },
     {
       "id": "c3c3bac0d0c6b6c1",
-      "sl_no": "2992",
+      "sl_no": "3008",
       "question_paper_code": "Introduction to Innovation, Ip Management & Entrepreneurship",
       "course_name": "Introduction to Innovation, Ip Management & Entrepreneurship",
       "course_code": "102009/ES400E",
@@ -29814,7 +30144,7 @@
     },
     {
       "id": "40b49af6a4ac9f40",
-      "sl_no": "3115",
+      "sl_no": "3132",
       "question_paper_code": "Introduction to IoT",
       "course_name": "Introduction to IoT",
       "course_code": "102902/CO601E",
@@ -29889,7 +30219,7 @@
     },
     {
       "id": "43869914e2ef8579",
-      "sl_no": "3224",
+      "sl_no": "3242",
       "question_paper_code": "Introduction to Machine Learning",
       "course_name": "Introduction to Machine Learning",
       "course_code": "102905/AD701C",
@@ -29979,7 +30309,7 @@
     },
     {
       "id": "e3f4cc4f3b90db7b",
-      "sl_no": "3208",
+      "sl_no": "3226",
       "question_paper_code": "Introduction to Mobile Robotics",
       "course_name": "Introduction to Mobile Robotics",
       "course_code": "102908/AE631M",
@@ -30039,7 +30369,7 @@
     },
     {
       "id": "666d612ca0ba575a",
-      "sl_no": "2963",
+      "sl_no": "2968",
       "question_paper_code": "Introduction To Python Programming",
       "course_name": "Introduction To Python Programming",
       "course_code": "102008/AD200F",
@@ -30189,7 +30519,7 @@
     },
     {
       "id": "84ee450b735ca8b7",
-      "sl_no": "3361",
+      "sl_no": "3391",
       "question_paper_code": "Introductory Topics In Statistics, Probability and Calculus",
       "course_name": "Introductory Topics In Statistics, Probability and Calculus",
       "course_code": "102009/MA100B",
@@ -30384,7 +30714,7 @@
     },
     {
       "id": "a303467c78a6a696",
-      "sl_no": "3148",
+      "sl_no": "3165",
       "question_paper_code": "IT Project Management",
       "course_name": "IT Project Management",
       "course_code": "101009/MS800B",
@@ -30399,7 +30729,7 @@
     },
     {
       "id": "2283589c1768ae77",
-      "sl_no": "3252",
+      "sl_no": "3270",
       "question_paper_code": "IT Project Management",
       "course_name": "IT Project Management",
       "course_code": "102009/CU702D",
@@ -30504,7 +30834,7 @@
     },
     {
       "id": "3576fb1692a7c584",
-      "sl_no": "3074",
+      "sl_no": "3091",
       "question_paper_code": "Language Processors",
       "course_name": "Language Processors",
       "course_code": "102003/CS600C",
@@ -30519,7 +30849,7 @@
     },
     {
       "id": "4ef2eb8319517ed8",
-      "sl_no": "3075",
+      "sl_no": "3092",
       "question_paper_code": "Language Processors",
       "course_name": "Language Processors",
       "course_code": "102003/CS600C",
@@ -30819,7 +31149,7 @@
     },
     {
       "id": "47e71130aabe7f07",
-      "sl_no": "2957",
+      "sl_no": "2961",
       "question_paper_code": "Linear Algebra",
       "course_name": "Linear Algebra",
       "course_code": "102009/MA200B",
@@ -30834,7 +31164,7 @@
     },
     {
       "id": "9db46f11aca91f89",
-      "sl_no": "2956",
+      "sl_no": "2960",
       "question_paper_code": "Linear Algebra",
       "course_name": "Linear Algebra",
       "course_code": "102009/MA200B",
@@ -31044,7 +31374,7 @@
     },
     {
       "id": "ae8fb349a9b7f212",
-      "sl_no": "3331",
+      "sl_no": "3349",
       "question_paper_code": "Linear Algebra for Data Science",
       "course_name": "Linear Algebra for Data Science",
       "course_code": "102008/MA505E",
@@ -31089,7 +31419,7 @@
     },
     {
       "id": "d6224dbb2befc999",
-      "sl_no": "3314",
+      "sl_no": "3332",
       "question_paper_code": "Linear Control System",
       "course_name": "Linear Control System",
       "course_code": "102005/EE500E",
@@ -31434,7 +31764,7 @@
     },
     {
       "id": "92d498ce93e0bf9e",
-      "sl_no": "3004",
+      "sl_no": "3021",
       "question_paper_code": "LINEAR OPTIMIZATION TECHNIQUES",
       "course_name": "LINEAR OPTIMIZATION TECHNIQUES",
       "course_code": "102002/AE401H",
@@ -31719,7 +32049,7 @@
     },
     {
       "id": "ae2eda55936c30eb",
-      "sl_no": "3267",
+      "sl_no": "3285",
       "question_paper_code": "Logic Circuit Design",
       "course_name": "Logic Circuit Design",
       "course_code": "102902/CO300A",
@@ -31974,7 +32304,7 @@
     },
     {
       "id": "7dab8596bb976b33",
-      "sl_no": "2962",
+      "sl_no": "2967",
       "question_paper_code": "Logic System Design",
       "course_name": "Logic System Design",
       "course_code": "102902/CO200F",
@@ -32154,7 +32484,7 @@
     },
     {
       "id": "6fdb1bdb842d2bed",
-      "sl_no": "2935",
+      "sl_no": "2936",
       "question_paper_code": "Machine Learning",
       "course_name": "Machine Learning",
       "course_code": "102905/IT531M",
@@ -32214,7 +32544,7 @@
     },
     {
       "id": "f7a0cc0f902ac81a",
-      "sl_no": "3071",
+      "sl_no": "3088",
       "question_paper_code": "Machine Learning",
       "course_name": "Machine Learning",
       "course_code": "102003/CS600A",
@@ -32229,7 +32559,7 @@
     },
     {
       "id": "42c470b7e2298b18",
-      "sl_no": "3070",
+      "sl_no": "3087",
       "question_paper_code": "Machine Learning",
       "course_name": "Machine Learning",
       "course_code": "102003/CS600A",
@@ -32244,7 +32574,7 @@
     },
     {
       "id": "a4f9c899dcc97a87",
-      "sl_no": "3350",
+      "sl_no": "3378",
       "question_paper_code": "Machine Learning",
       "course_name": "Machine Learning",
       "course_code": "102905/IT531M",
@@ -32379,7 +32709,7 @@
     },
     {
       "id": "32b91ddc736722b1",
-      "sl_no": "3055",
+      "sl_no": "3072",
       "question_paper_code": "Machine Learning Algorithms",
       "course_name": "Machine Learning Algorithms",
       "course_code": "102008/AD600C",
@@ -32394,7 +32724,7 @@
     },
     {
       "id": "90914908ae032908",
-      "sl_no": "3056",
+      "sl_no": "3073",
       "question_paper_code": "Machine Learning Algorithms",
       "course_name": "Machine Learning Algorithms",
       "course_code": "102008/AD600C",
@@ -32409,7 +32739,7 @@
     },
     {
       "id": "3b52a724e5c2bfdf",
-      "sl_no": "3255",
+      "sl_no": "3273",
       "question_paper_code": "Machine Learning Algorithms",
       "course_name": "Machine Learning Algorithms",
       "course_code": "102001/EC706A",
@@ -32424,7 +32754,7 @@
     },
     {
       "id": "b1b96ebff367630e",
-      "sl_no": "3371",
+      "sl_no": "3404",
       "question_paper_code": "Machine Learning Algorithms",
       "course_name": "Machine Learning Algorithms",
       "course_code": "202802/CO100C",
@@ -32439,7 +32769,7 @@
     },
     {
       "id": "a878d95bb5ad188f",
-      "sl_no": "3189",
+      "sl_no": "3206",
       "question_paper_code": "Machine Learning Algorithms (MLA)",
       "course_name": "Machine Learning Algorithms (MLA)",
       "course_code": "202108/IT200A",
@@ -32529,7 +32859,7 @@
     },
     {
       "id": "5b0c023d9a741ef2",
-      "sl_no": "3089",
+      "sl_no": "3106",
       "question_paper_code": "Machine Learning: Concepts and Techniques",
       "course_name": "Machine Learning: Concepts and Techniques",
       "course_code": "102009/CU603E",
@@ -32723,8 +33053,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/214721.pdf"
     },
     {
+      "id": "1e4a808c950c87e2",
+      "sl_no": "3010",
+      "question_paper_code": "Machine Tools and Metrology",
+      "course_name": "Machine Tools and Metrology",
+      "course_code": "102006/ME400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215909.pdf"
+    },
+    {
       "id": "b61e659d32c6a1fe",
-      "sl_no": "2993",
+      "sl_no": "3009",
       "question_paper_code": "Machine Tools and Metrology",
       "course_name": "Machine Tools and Metrology",
       "course_code": "102006/ME400A",
@@ -32739,7 +33084,7 @@
     },
     {
       "id": "4531ac26ad0d3ad5",
-      "sl_no": "3236",
+      "sl_no": "3254",
       "question_paper_code": "Maintenance & Rehabilitation of Structures",
       "course_name": "Maintenance & Rehabilitation of Structures",
       "course_code": "102007/CE701B",
@@ -32949,7 +33294,7 @@
     },
     {
       "id": "ac9d1cb03b8be3a3",
-      "sl_no": "3266",
+      "sl_no": "3284",
       "question_paper_code": "Management for Engineers",
       "course_name": "Management for Engineers",
       "course_code": "102903/CO900F",
@@ -33114,7 +33459,7 @@
     },
     {
       "id": "60663b42f19be662",
-      "sl_no": "2978",
+      "sl_no": "2989",
       "question_paper_code": "Management for Software Engineers",
       "course_name": "Management for Software Engineers",
       "course_code": "102903/CO900E",
@@ -33504,7 +33849,7 @@
     },
     {
       "id": "31b836d8b2a466d7",
-      "sl_no": "3343",
+      "sl_no": "3361",
       "question_paper_code": "Manufacturing Processes",
       "course_name": "Manufacturing Processes",
       "course_code": "102006/ME500E",
@@ -33564,7 +33909,7 @@
     },
     {
       "id": "e9a04de38364cf7b",
-      "sl_no": "3149",
+      "sl_no": "3166",
       "question_paper_code": "Marketing Research and Marketing Management",
       "course_name": "Marketing Research and Marketing Management",
       "course_code": "101009/MS800C",
@@ -33579,7 +33924,7 @@
     },
     {
       "id": "9758d37f3bc4efb1",
-      "sl_no": "3251",
+      "sl_no": "3269",
       "question_paper_code": "Marketing Research and Marketing Management",
       "course_name": "Marketing Research and Marketing Management",
       "course_code": "102009/CU701D",
@@ -33654,7 +33999,7 @@
     },
     {
       "id": "d761e344ef9ec24d",
-      "sl_no": "3288",
+      "sl_no": "3306",
       "question_paper_code": "Materials Science and Engineering",
       "course_name": "Materials Science and Engineering",
       "course_code": "102006/ME300D",
@@ -33789,7 +34134,7 @@
     },
     {
       "id": "d6e2b4ed17fc24ae",
-      "sl_no": "3369",
+      "sl_no": "3402",
       "question_paper_code": "Mathematical Foundations",
       "course_name": "Mathematical Foundations",
       "course_code": "202902/MA100A",
@@ -33849,7 +34194,7 @@
     },
     {
       "id": "5e25112ccbbe8097",
-      "sl_no": "3367",
+      "sl_no": "3400",
       "question_paper_code": "Mathematical Foundations for Data Science",
       "course_name": "Mathematical Foundations for Data Science",
       "course_code": "202108/MA100A",
@@ -33894,7 +34239,7 @@
     },
     {
       "id": "4c7f40b87e0271a8",
-      "sl_no": "3375",
+      "sl_no": "3410",
       "question_paper_code": "Mathematical Foundations for Machine Learning",
       "course_name": "Mathematical Foundations for Machine Learning",
       "course_code": "202107/MA100A",
@@ -33909,7 +34254,7 @@
     },
     {
       "id": "f5d68f44bde45707",
-      "sl_no": "3225",
+      "sl_no": "3243",
       "question_paper_code": "Mathematical Methods for Engineering",
       "course_name": "Mathematical Methods for Engineering",
       "course_code": "102909/MA701C",
@@ -33939,7 +34284,7 @@
     },
     {
       "id": "692934270e838b47",
-      "sl_no": "3012",
+      "sl_no": "3029",
       "question_paper_code": "MATHEMATICAL OPTIMIZATION FOR ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING",
       "course_name": "MATHEMATICAL OPTIMIZATION FOR ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING",
       "course_code": "102908/MA401M",
@@ -33969,7 +34314,7 @@
     },
     {
       "id": "3b283930dfd074d4",
-      "sl_no": "3003",
+      "sl_no": "3020",
       "question_paper_code": "MATHEMATICS FOR CYBER SECURITY",
       "course_name": "MATHEMATICS FOR CYBER SECURITY",
       "course_code": "102004/MA401H",
@@ -34059,7 +34404,7 @@
     },
     {
       "id": "9f1d00dc4f41edbc",
-      "sl_no": "3313",
+      "sl_no": "3331",
       "question_paper_code": "Mathematics for Machine Learning",
       "course_name": "Mathematics for Machine Learning",
       "course_code": "102902/MA501E",
@@ -34074,7 +34419,7 @@
     },
     {
       "id": "0507e8b6a7b2f7be",
-      "sl_no": "3000",
+      "sl_no": "3017",
       "question_paper_code": "MATHEMATICS IN CRYPTOGRAPHY",
       "course_name": "MATHEMATICS IN CRYPTOGRAPHY",
       "course_code": "102009/MA401H",
@@ -34884,7 +35229,7 @@
     },
     {
       "id": "aace5c7b2af141d2",
-      "sl_no": "3289",
+      "sl_no": "3307",
       "question_paper_code": "Mechanics of Materials",
       "course_name": "Mechanics of Materials",
       "course_code": "102006/ME300A",
@@ -35319,7 +35664,7 @@
     },
     {
       "id": "55e0a17d82c59236",
-      "sl_no": "3268",
+      "sl_no": "3286",
       "question_paper_code": "Mechanics of Solids",
       "course_name": "Mechanics of Solids",
       "course_code": "102007/CE300C",
@@ -35439,7 +35784,7 @@
     },
     {
       "id": "ef26f1515cd150ad",
-      "sl_no": "3179",
+      "sl_no": "3196",
       "question_paper_code": "Mechatronics",
       "course_name": "Mechatronics",
       "course_code": "101006/ME800A",
@@ -35454,7 +35799,7 @@
     },
     {
       "id": "01090b4988491ec9",
-      "sl_no": "3180",
+      "sl_no": "3197",
       "question_paper_code": "Mechatronics",
       "course_name": "Mechatronics",
       "course_code": "101006/ME800A",
@@ -35499,7 +35844,7 @@
     },
     {
       "id": "cfc01e6a459d0e2e",
-      "sl_no": "3342",
+      "sl_no": "3360",
       "question_paper_code": "Mechatronics and Industrial Automation",
       "course_name": "Mechatronics and Industrial Automation",
       "course_code": "102006/ME500D",
@@ -35529,7 +35874,7 @@
     },
     {
       "id": "335ee330e4375e49",
-      "sl_no": "3022",
+      "sl_no": "3039",
       "question_paper_code": "Mechatronics#",
       "course_name": "Mechatronics#",
       "course_code": "101002/AE801D",
@@ -35544,7 +35889,7 @@
     },
     {
       "id": "db9477bbf3f410c5",
-      "sl_no": "3256",
+      "sl_no": "3274",
       "question_paper_code": "MEMS",
       "course_name": "MEMS",
       "course_code": "102001/EC701B",
@@ -35604,7 +35949,7 @@
     },
     {
       "id": "c5b2e8b46e3e8d14",
-      "sl_no": "3021",
+      "sl_no": "3038",
       "question_paper_code": "MEMS#",
       "course_name": "MEMS#",
       "course_code": "101002/AE806C",
@@ -35619,7 +35964,7 @@
     },
     {
       "id": "12f7f164ee019322",
-      "sl_no": "3214",
+      "sl_no": "3232",
       "question_paper_code": "Metal Additive Manufacturing",
       "course_name": "Metal Additive Manufacturing",
       "course_code": "102907/ME631M",
@@ -35814,7 +36159,7 @@
     },
     {
       "id": "e39c7ceddae937b3",
-      "sl_no": "3217",
+      "sl_no": "3235",
       "question_paper_code": "Micro and Nano Electro Mechanical System (MEMS and NEMS)",
       "course_name": "Micro and Nano Electro Mechanical System (MEMS and NEMS)",
       "course_code": "102002/AE701A",
@@ -35829,7 +36174,7 @@
     },
     {
       "id": "2b796df7bab1b069",
-      "sl_no": "3294",
+      "sl_no": "3312",
       "question_paper_code": "Micro and Nano Manufacturing",
       "course_name": "Micro and Nano Manufacturing",
       "course_code": "102006/ME702B",
@@ -35949,7 +36294,7 @@
     },
     {
       "id": "96d450f10d1235a0",
-      "sl_no": "3181",
+      "sl_no": "3198",
       "question_paper_code": "Micro and Nano Manufacturing#",
       "course_name": "Micro and Nano Manufacturing#",
       "course_code": "101006/ME806B",
@@ -36023,8 +36368,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/214128.pdf"
     },
     {
+      "id": "1bcb1b86be2f206a",
+      "sl_no": "2995",
+      "question_paper_code": "Microcontroller and Interfacing",
+      "course_name": "Microcontroller and Interfacing",
+      "course_code": "102001/EC400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215903.pdf"
+    },
+    {
       "id": "ad2f7b4bfb79f5cc",
-      "sl_no": "2982",
+      "sl_no": "2994",
       "question_paper_code": "Microcontroller and Interfacing",
       "course_name": "Microcontroller and Interfacing",
       "course_code": "102001/EC400A",
@@ -36054,7 +36414,7 @@
     },
     {
       "id": "d36873f8bb6a0b5d",
-      "sl_no": "3315",
+      "sl_no": "3333",
       "question_paper_code": "Microcontrollers Based Embedded System",
       "course_name": "Microcontrollers Based Embedded System",
       "course_code": "102005/EE500A",
@@ -36399,7 +36759,7 @@
     },
     {
       "id": "dc27a4bb58afa376",
-      "sl_no": "3091",
+      "sl_no": "3108",
       "question_paper_code": "Microwave and Antennas",
       "course_name": "Microwave and Antennas",
       "course_code": "102001/EC600A",
@@ -36414,7 +36774,7 @@
     },
     {
       "id": "cfc92880ac8d23ff",
-      "sl_no": "3092",
+      "sl_no": "3109",
       "question_paper_code": "Microwave and Antennas",
       "course_name": "Microwave and Antennas",
       "course_code": "102001/EC600A",
@@ -36609,7 +36969,7 @@
     },
     {
       "id": "c8aae9908c69c853",
-      "sl_no": "3249",
+      "sl_no": "3267",
       "question_paper_code": "Mobile Computing",
       "course_name": "Mobile Computing",
       "course_code": "102009/CU703B",
@@ -36759,7 +37119,7 @@
     },
     {
       "id": "b0bb6b0511ca1b23",
-      "sl_no": "3143",
+      "sl_no": "3160",
       "question_paper_code": "Mobile Computing#",
       "course_name": "Mobile Computing#",
       "course_code": "101003/CS807C",
@@ -36774,7 +37134,7 @@
     },
     {
       "id": "a3af026d46086ee3",
-      "sl_no": "3144",
+      "sl_no": "3161",
       "question_paper_code": "Mobile Computing#",
       "course_name": "Mobile Computing#",
       "course_code": "101003/CS807C",
@@ -36969,7 +37329,7 @@
     },
     {
       "id": "5efbc4c4fc4147c3",
-      "sl_no": "3204",
+      "sl_no": "3221",
       "question_paper_code": "Modern Database Management",
       "course_name": "Modern Database Management",
       "course_code": "202902/CO200B",
@@ -37104,7 +37464,7 @@
     },
     {
       "id": "22d19bd325b5793c",
-      "sl_no": "3192",
+      "sl_no": "3209",
       "question_paper_code": "Multimedia System",
       "course_name": "Multimedia System",
       "course_code": "202905/EC201E",
@@ -37194,7 +37554,7 @@
     },
     {
       "id": "267a4a5542b2d59a",
-      "sl_no": "3136",
+      "sl_no": "3153",
       "question_paper_code": "Multivariate Data Analysis#",
       "course_name": "Multivariate Data Analysis#",
       "course_code": "101008/MA807D",
@@ -37224,7 +37584,7 @@
     },
     {
       "id": "27a954a4b074a2bf",
-      "sl_no": "3137",
+      "sl_no": "3154",
       "question_paper_code": "Nanoelectronics#",
       "course_name": "Nanoelectronics#",
       "course_code": "101002/AE806B",
@@ -37404,7 +37764,7 @@
     },
     {
       "id": "6945789cd0306223",
-      "sl_no": "3178",
+      "sl_no": "3195",
       "question_paper_code": "Natural Language Processing#",
       "course_name": "Natural Language Processing#",
       "course_code": "101004/IT805D",
@@ -37419,7 +37779,7 @@
     },
     {
       "id": "34e3d6a6d1332e67",
-      "sl_no": "3002",
+      "sl_no": "3019",
       "question_paper_code": "NETWORK ANALYSIS AND SYNTHESIS",
       "course_name": "NETWORK ANALYSIS AND SYNTHESIS",
       "course_code": "102005/EE400H",
@@ -37794,7 +38154,7 @@
     },
     {
       "id": "7ee52e5c4d269f8f",
-      "sl_no": "3264",
+      "sl_no": "3282",
       "question_paper_code": "Network Theory",
       "course_name": "Network Theory",
       "course_code": "102902/CO300C",
@@ -37869,7 +38229,7 @@
     },
     {
       "id": "ea113d19d678316b",
-      "sl_no": "3184",
+      "sl_no": "3201",
       "question_paper_code": "New and Renewable Energy Engineering#",
       "course_name": "New and Renewable Energy Engineering#",
       "course_code": "101006/ME805D",
@@ -37884,7 +38244,7 @@
     },
     {
       "id": "03fdc45d8b4cf9ff",
-      "sl_no": "3183",
+      "sl_no": "3200",
       "question_paper_code": "New and Renewable Energy Engineering#",
       "course_name": "New and Renewable Energy Engineering#",
       "course_code": "101006/ME805D",
@@ -37899,7 +38259,7 @@
     },
     {
       "id": "a794a740bdfdfe86",
-      "sl_no": "3295",
+      "sl_no": "3313",
       "question_paper_code": "Non-Destructive Testing",
       "course_name": "Non-Destructive Testing",
       "course_code": "102006/ME703B",
@@ -38049,7 +38409,7 @@
     },
     {
       "id": "5b41ba41960e9540",
-      "sl_no": "2996",
+      "sl_no": "3013",
       "question_paper_code": "NUMBER THEORY",
       "course_name": "NUMBER THEORY",
       "course_code": "102003/MA401H",
@@ -38109,7 +38469,7 @@
     },
     {
       "id": "bacb93fa70ead6fc",
-      "sl_no": "3060",
+      "sl_no": "3077",
       "question_paper_code": "Numerical Methods in Data Science",
       "course_name": "Numerical Methods in Data Science",
       "course_code": "102008/MA601E",
@@ -38349,7 +38709,7 @@
     },
     {
       "id": "c3d90a2b9546938c",
-      "sl_no": "3277",
+      "sl_no": "3295",
       "question_paper_code": "Object Oriented Programming",
       "course_name": "Object Oriented Programming",
       "course_code": "102009/CU300B",
@@ -38424,7 +38784,7 @@
     },
     {
       "id": "e227dc7a5e88b6d3",
-      "sl_no": "3272",
+      "sl_no": "3290",
       "question_paper_code": "Object Oriented Programming Concepts Using Java",
       "course_name": "Object Oriented Programming Concepts Using Java",
       "course_code": "102802/CO300A",
@@ -38679,7 +39039,7 @@
     },
     {
       "id": "2e12cb70f98b6cdb",
-      "sl_no": "2984",
+      "sl_no": "2997",
       "question_paper_code": "Object Oriented Techniques",
       "course_name": "Object Oriented Techniques",
       "course_code": "102008/AD400A",
@@ -38691,6 +39051,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S4 Btech Regular (2024 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215891.pdf"
+    },
+    {
+      "id": "0fc0c32461f76880",
+      "sl_no": "2998",
+      "question_paper_code": "Object Oriented Techniques",
+      "course_name": "Object Oriented Techniques",
+      "course_code": "102008/AD400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215892.pdf"
     },
     {
       "id": "88e1e27b0580b1ca",
@@ -39084,7 +39459,7 @@
     },
     {
       "id": "b22fb40bc53f363d",
-      "sl_no": "2975",
+      "sl_no": "2985",
       "question_paper_code": "Operating Systems",
       "course_name": "Operating Systems",
       "course_code": "102903/CO400B",
@@ -39098,8 +39473,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215914.pdf"
     },
     {
+      "id": "6b289186cf249451",
+      "sl_no": "2986",
+      "question_paper_code": "Operating Systems",
+      "course_name": "Operating Systems",
+      "course_code": "102903/CO400B",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215915.pdf"
+    },
+    {
       "id": "0e2a4cfb102b913e",
-      "sl_no": "2990",
+      "sl_no": "3006",
       "question_paper_code": "Operating Systems",
       "course_name": "Operating Systems",
       "course_code": "102009/CU400D",
@@ -39234,7 +39624,7 @@
     },
     {
       "id": "8ea51c3e62f0048f",
-      "sl_no": "3335",
+      "sl_no": "3353",
       "question_paper_code": "Operations Research",
       "course_name": "Operations Research",
       "course_code": "102009/MA500E",
@@ -39489,7 +39879,7 @@
     },
     {
       "id": "4708f749326ba885",
-      "sl_no": "3328",
+      "sl_no": "3346",
       "question_paper_code": "Optimization Techniques and Numerical Analysis",
       "course_name": "Optimization Techniques and Numerical Analysis",
       "course_code": "102008/MA500B",
@@ -39504,7 +39894,7 @@
     },
     {
       "id": "db7d1eb0780db2d1",
-      "sl_no": "3327",
+      "sl_no": "3345",
       "question_paper_code": "Optimization Techniques and Numerical Analysis",
       "course_name": "Optimization Techniques and Numerical Analysis",
       "course_code": "102008/MA500B",
@@ -39549,7 +39939,7 @@
     },
     {
       "id": "d0d5617b8df45638",
-      "sl_no": "3161",
+      "sl_no": "3178",
       "question_paper_code": "Optimization Techniques#",
       "course_name": "Optimization Techniques#",
       "course_code": "101001/MA802D",
@@ -39564,7 +39954,7 @@
     },
     {
       "id": "faa79856a5b88343",
-      "sl_no": "3058",
+      "sl_no": "3075",
       "question_paper_code": "Parallel and Concurrent Programming",
       "course_name": "Parallel and Concurrent Programming",
       "course_code": "102008/AD600D",
@@ -39579,7 +39969,7 @@
     },
     {
       "id": "a71f70acbbe4ebf6",
-      "sl_no": "3057",
+      "sl_no": "3074",
       "question_paper_code": "Parallel and Concurrent Programming",
       "course_name": "Parallel and Concurrent Programming",
       "course_code": "102008/AD600D",
@@ -39609,7 +39999,7 @@
     },
     {
       "id": "42415733c93d7a0f",
-      "sl_no": "3320",
+      "sl_no": "3338",
       "question_paper_code": "Parallel and Pipelined Computer Architecture",
       "course_name": "Parallel and Pipelined Computer Architecture",
       "course_code": "102001/EC500B",
@@ -39833,8 +40223,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/212792.pdf"
     },
     {
+      "id": "c5da66d1c983c47d",
+      "sl_no": "3370",
+      "question_paper_code": "PATTERN RECOGNITION",
+      "course_name": "PATTERN RECOGNITION",
+      "course_code": "102008/AD501H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217027.pdf"
+    },
+    {
       "id": "1a167f6241887bec",
-      "sl_no": "2926",
+      "sl_no": "2927",
       "question_paper_code": "PATTERN RECOGNITION",
       "course_name": "PATTERN RECOGNITION",
       "course_code": "102008/AD501H",
@@ -39849,7 +40254,7 @@
     },
     {
       "id": "2bbc04d8139cf2d6",
-      "sl_no": "3202",
+      "sl_no": "3219",
       "question_paper_code": "Pattern Recognition",
       "course_name": "Pattern Recognition",
       "course_code": "202107/AD202C",
@@ -40224,7 +40629,7 @@
     },
     {
       "id": "057d8c29f0c6bd59",
-      "sl_no": "3106",
+      "sl_no": "3123",
       "question_paper_code": "Power Electronics",
       "course_name": "Power Electronics",
       "course_code": "102005/EE600B",
@@ -40239,7 +40644,7 @@
     },
     {
       "id": "4d95c83ab277fa14",
-      "sl_no": "3105",
+      "sl_no": "3122",
       "question_paper_code": "Power Electronics",
       "course_name": "Power Electronics",
       "course_code": "102005/EE600B",
@@ -40254,7 +40659,7 @@
     },
     {
       "id": "29b7f8bad46b0dd2",
-      "sl_no": "3261",
+      "sl_no": "3279",
       "question_paper_code": "Power Quality",
       "course_name": "Power Quality",
       "course_code": "102005/EE702B",
@@ -40314,7 +40719,7 @@
     },
     {
       "id": "d0d87a1786fca83f",
-      "sl_no": "3316",
+      "sl_no": "3334",
       "question_paper_code": "Power System 1",
       "course_name": "Power System 1",
       "course_code": "102005/EE500B",
@@ -40329,7 +40734,7 @@
     },
     {
       "id": "123a8a6114329c60",
-      "sl_no": "3104",
+      "sl_no": "3121",
       "question_paper_code": "Power System II",
       "course_name": "Power System II",
       "course_code": "102005/EE600A",
@@ -40344,7 +40749,7 @@
     },
     {
       "id": "671a1f5e1ec82f6f",
-      "sl_no": "3103",
+      "sl_no": "3120",
       "question_paper_code": "Power System II",
       "course_name": "Power System II",
       "course_code": "102005/EE600A",
@@ -40793,6 +41198,21 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215419.pdf"
     },
     {
+      "id": "2527f49e25c60340",
+      "sl_no": "3393",
+      "question_paper_code": "Principles of Electrical Engineering",
+      "course_name": "Principles of Electrical Engineering",
+      "course_code": "102009/EE100D",
+      "actual_subject_code": null,
+      "semester": "S1",
+      "exam_type": "Regular",
+      "admission_year": 2026,
+      "exam_month": "November",
+      "exam_year": 2026,
+      "raw_exam_details": "S1 Btech End Semester Examinations (2026 admns.) November 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/216903.pdf"
+    },
+    {
       "id": "18123a88a5cbb2cf",
       "sl_no": "526",
       "question_paper_code": "Principles of Electronics",
@@ -40929,7 +41349,7 @@
     },
     {
       "id": "91d7f30ceb9d0463",
-      "sl_no": "2959",
+      "sl_no": "2963",
       "question_paper_code": "Principles of Electronics Engineering",
       "course_name": "Principles of Electronics Engineering",
       "course_code": "102009/EC200D",
@@ -40941,6 +41361,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S2 Btech Regular (2025 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215848.pdf"
+    },
+    {
+      "id": "fcbd04a9345e292c",
+      "sl_no": "2964",
+      "question_paper_code": "Principles of Electronics Engineering",
+      "course_name": "Principles of Electronics Engineering",
+      "course_code": "102009/EC200D",
+      "actual_subject_code": null,
+      "semester": "S2",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S2 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215849.pdf"
     },
     {
       "id": "45e803f77d2f7d1a",
@@ -41094,7 +41529,7 @@
     },
     {
       "id": "390761a23f07f3e9",
-      "sl_no": "2970",
+      "sl_no": "2978",
       "question_paper_code": "Probability Distributions and Advanced Computational Methods",
       "course_name": "Probability Distributions and Advanced Computational Methods",
       "course_code": "102902/MA400B",
@@ -41106,6 +41541,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S4 Btech Regular (2024 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215917.pdf"
+    },
+    {
+      "id": "98f6735665bd828d",
+      "sl_no": "2979",
+      "question_paper_code": "Probability Distributions and Advanced Computational Methods",
+      "course_name": "Probability Distributions and Advanced Computational Methods",
+      "course_code": "102902/MA400B",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215918.pdf"
     },
     {
       "id": "d5e4bd19a7692282",
@@ -41124,7 +41574,7 @@
     },
     {
       "id": "db8658d2d0b90e16",
-      "sl_no": "2976",
+      "sl_no": "2987",
       "question_paper_code": "Probability Distributions, Numerical Analysis and Statistical Methods",
       "course_name": "Probability Distributions, Numerical Analysis and Statistical Methods",
       "course_code": "101003/CS400C",
@@ -41154,7 +41604,7 @@
     },
     {
       "id": "f460ba9c1e361b84",
-      "sl_no": "2965",
+      "sl_no": "2971",
       "question_paper_code": "Probability Distributions, Random Processes and Fuzzy Sets",
       "course_name": "Probability Distributions, Random Processes and Fuzzy Sets",
       "course_code": "102903/MA400B",
@@ -41166,6 +41616,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S4 Btech Regular (2024 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215912.pdf"
+    },
+    {
+      "id": "5e7ef95492e30424",
+      "sl_no": "2972",
+      "question_paper_code": "Probability Distributions, Random Processes and Fuzzy Sets",
+      "course_name": "Probability Distributions, Random Processes and Fuzzy Sets",
+      "course_code": "102903/MA400B",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215913.pdf"
     },
     {
       "id": "aff9162dcc470376",
@@ -41889,7 +42354,7 @@
     },
     {
       "id": "795a6cb2e79cfcac",
-      "sl_no": "3043",
+      "sl_no": "3060",
       "question_paper_code": "Process Dynamics and Industrial Automation",
       "course_name": "Process Dynamics and Industrial Automation",
       "course_code": "102002/AE600A",
@@ -41904,7 +42369,7 @@
     },
     {
       "id": "8fd3c9a822cbe323",
-      "sl_no": "3042",
+      "sl_no": "3059",
       "question_paper_code": "Process Dynamics and Industrial Automation",
       "course_name": "Process Dynamics and Industrial Automation",
       "course_code": "102002/AE600A",
@@ -41934,7 +42399,7 @@
     },
     {
       "id": "13925821ee6dcccc",
-      "sl_no": "2995",
+      "sl_no": "3012",
       "question_paper_code": "Production and Operations Management",
       "course_name": "Production and Operations Management",
       "course_code": "102006/ME900E",
@@ -42984,7 +43449,7 @@
     },
     {
       "id": "f0b1edac062cfb5d",
-      "sl_no": "3033",
+      "sl_no": "3050",
       "question_paper_code": "Programming Paradigms#",
       "course_name": "Programming Paradigms#",
       "course_code": "101003/CS802B",
@@ -42999,7 +43464,7 @@
     },
     {
       "id": "558e7d915dcddacb",
-      "sl_no": "3034",
+      "sl_no": "3051",
       "question_paper_code": "Programming Paradigms#",
       "course_name": "Programming Paradigms#",
       "course_code": "101003/CS802B",
@@ -43044,7 +43509,7 @@
     },
     {
       "id": "cc0b0954a4d461b2",
-      "sl_no": "3185",
+      "sl_no": "3202",
       "question_paper_code": "Project Planning and Management#",
       "course_name": "Project Planning and Management#",
       "course_code": "101006/ME808D",
@@ -43089,7 +43554,7 @@
     },
     {
       "id": "b32355d9ac16be1f",
-      "sl_no": "3150",
+      "sl_no": "3167",
       "question_paper_code": "Psychology#",
       "course_name": "Psychology#",
       "course_code": "101009/EN803D",
@@ -43104,7 +43569,7 @@
     },
     {
       "id": "64292f62a35959e2",
-      "sl_no": "3231",
+      "sl_no": "3249",
       "question_paper_code": "Publication and Research Ethics",
       "course_name": "Publication and Research Ethics",
       "course_code": "102909/CO901D",
@@ -43134,7 +43599,7 @@
     },
     {
       "id": "627a0e8f3344534b",
-      "sl_no": "3013",
+      "sl_no": "3030",
       "question_paper_code": "PYTHON FOR AI AND ML",
       "course_name": "PYTHON FOR AI AND ML",
       "course_code": "102905/IT401M",
@@ -43224,7 +43689,7 @@
     },
     {
       "id": "8d167710f2596381",
-      "sl_no": "2974",
+      "sl_no": "2983",
       "question_paper_code": "Python for Engineers",
       "course_name": "Python for Engineers",
       "course_code": "102902/CO400A",
@@ -43236,6 +43701,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S4 Btech Regular (2024 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215896.pdf"
+    },
+    {
+      "id": "d15f8a26a652dbbf",
+      "sl_no": "2984",
+      "question_paper_code": "Python for Engineers",
+      "course_name": "Python for Engineers",
+      "course_code": "102902/CO400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215897.pdf"
     },
     {
       "id": "7d1de75e8ca57155",
@@ -43314,7 +43794,7 @@
     },
     {
       "id": "3ab257486a286bf9",
-      "sl_no": "3014",
+      "sl_no": "3031",
       "question_paper_code": "PYTHON PROGRAMMING",
       "course_name": "PYTHON PROGRAMMING",
       "course_code": "102905/CS401M",
@@ -43329,7 +43809,7 @@
     },
     {
       "id": "2c77e05c5b396935",
-      "sl_no": "3015",
+      "sl_no": "3032",
       "question_paper_code": "PYTHON PROGRAMMING",
       "course_name": "PYTHON PROGRAMMING",
       "course_code": "102905/CS401M",
@@ -43359,7 +43839,7 @@
     },
     {
       "id": "3736b0e9b41b172d",
-      "sl_no": "3220",
+      "sl_no": "3238",
       "question_paper_code": "Python Programming for Engineers",
       "course_name": "Python Programming for Engineers",
       "course_code": "102905/CS704C",
@@ -43419,7 +43899,7 @@
     },
     {
       "id": "1738f5947329ffb8",
-      "sl_no": "3305",
+      "sl_no": "3323",
       "question_paper_code": "Quantity Surveying and Estimation Practices",
       "course_name": "Quantity Surveying and Estimation Practices",
       "course_code": "102007/CE500D",
@@ -43494,7 +43974,7 @@
     },
     {
       "id": "2bc4ff35320227fc",
-      "sl_no": "3024",
+      "sl_no": "3041",
       "question_paper_code": "Quantity Surveying and Valuation",
       "course_name": "Quantity Surveying and Valuation",
       "course_code": "101007/CE800A",
@@ -43509,7 +43989,7 @@
     },
     {
       "id": "2b3c306053606963",
-      "sl_no": "3253",
+      "sl_no": "3271",
       "question_paper_code": "Real Time Operating System",
       "course_name": "Real Time Operating System",
       "course_code": "102001/EC701A",
@@ -43599,7 +44079,7 @@
     },
     {
       "id": "30ba0cd4e0516ffd",
-      "sl_no": "3159",
+      "sl_no": "3176",
       "question_paper_code": "Real Time Operating Systems#",
       "course_name": "Real Time Operating Systems#",
       "course_code": "101001/EC802C",
@@ -43614,7 +44094,7 @@
     },
     {
       "id": "f1afbc8f0dfd6b9b",
-      "sl_no": "3158",
+      "sl_no": "3175",
       "question_paper_code": "Real Time Operating Systems#",
       "course_name": "Real Time Operating Systems#",
       "course_code": "101001/EC802C",
@@ -43629,7 +44109,7 @@
     },
     {
       "id": "42f3c35c65ad8624",
-      "sl_no": "3120",
+      "sl_no": "3137",
       "question_paper_code": "Refrigeration and Air-Conditioning",
       "course_name": "Refrigeration and Air-Conditioning",
       "course_code": "102006/ME600C",
@@ -43644,7 +44124,7 @@
     },
     {
       "id": "fab26ca0a21057ac",
-      "sl_no": "3121",
+      "sl_no": "3138",
       "question_paper_code": "Refrigeration and Air-Conditioning",
       "course_name": "Refrigeration and Air-Conditioning",
       "course_code": "102006/ME600C",
@@ -43659,7 +44139,7 @@
     },
     {
       "id": "322434a077c6a0fd",
-      "sl_no": "2933",
+      "sl_no": "2934",
       "question_paper_code": "Rehabilitation Engineering",
       "course_name": "Rehabilitation Engineering",
       "course_code": "102908/EC531M",
@@ -43674,7 +44154,7 @@
     },
     {
       "id": "e2ccaa341c24ef52",
-      "sl_no": "3348",
+      "sl_no": "3376",
       "question_paper_code": "Rehabilitation Engineering",
       "course_name": "Rehabilitation Engineering",
       "course_code": "102908/EC531M",
@@ -43689,7 +44169,7 @@
     },
     {
       "id": "2ca75d47e2bdedc5",
-      "sl_no": "2912",
+      "sl_no": "2913",
       "question_paper_code": "Reinforcement Learning#",
       "course_name": "Reinforcement Learning#",
       "course_code": "202902/CO303A",
@@ -43704,7 +44184,7 @@
     },
     {
       "id": "0f23bbd44682acc1",
-      "sl_no": "3363",
+      "sl_no": "3395",
       "question_paper_code": "Reinforcement Learning#",
       "course_name": "Reinforcement Learning#",
       "course_code": "202902/CO303A",
@@ -43719,7 +44199,7 @@
     },
     {
       "id": "d27b91621bfa860f",
-      "sl_no": "2913",
+      "sl_no": "2914",
       "question_paper_code": "Reinforcement Learning#",
       "course_name": "Reinforcement Learning#",
       "course_code": "202902/CO303A",
@@ -43734,7 +44214,7 @@
     },
     {
       "id": "c9ea8c6f4bb01633",
-      "sl_no": "3125",
+      "sl_no": "3142",
       "question_paper_code": "Renewable and Clean Energy Technologies",
       "course_name": "Renewable and Clean Energy Technologies",
       "course_code": "102006/ME601E",
@@ -43749,7 +44229,7 @@
     },
     {
       "id": "c0ac271b0f218bda",
-      "sl_no": "3124",
+      "sl_no": "3141",
       "question_paper_code": "Renewable and Clean Energy Technologies",
       "course_name": "Renewable and Clean Energy Technologies",
       "course_code": "102006/ME601E",
@@ -43854,7 +44334,7 @@
     },
     {
       "id": "b5b3d95a33737c7d",
-      "sl_no": "3222",
+      "sl_no": "3240",
       "question_paper_code": "Renewable Energy Engineering",
       "course_name": "Renewable Energy Engineering",
       "course_code": "102908/ME702C",
@@ -43944,7 +44424,7 @@
     },
     {
       "id": "e1454be9a686a1bf",
-      "sl_no": "3110",
+      "sl_no": "3127",
       "question_paper_code": "Renewable Energy Systems",
       "course_name": "Renewable Energy Systems",
       "course_code": "102005/EE602E",
@@ -44274,7 +44754,7 @@
     },
     {
       "id": "7b7719ce94597545",
-      "sl_no": "3026",
+      "sl_no": "3043",
       "question_paper_code": "Repair and Rehabilitation of Buildings#",
       "course_name": "Repair and Rehabilitation of Buildings#",
       "course_code": "101007/CE805C",
@@ -44289,7 +44769,7 @@
     },
     {
       "id": "27a6e55766bb150a",
-      "sl_no": "3027",
+      "sl_no": "3044",
       "question_paper_code": "Repair and Rehabilitation of Buildings#",
       "course_name": "Repair and Rehabilitation of Buildings#",
       "course_code": "101007/CE805C",
@@ -44304,7 +44784,7 @@
     },
     {
       "id": "836fad851358ac71",
-      "sl_no": "2938",
+      "sl_no": "2939",
       "question_paper_code": "Research and Publication Ethics",
       "course_name": "Research and Publication Ethics",
       "course_code": "300900/CO100U",
@@ -44334,7 +44814,7 @@
     },
     {
       "id": "721d89a341584481",
-      "sl_no": "3226",
+      "sl_no": "3244",
       "question_paper_code": "Research Methodology and IPR",
       "course_name": "Research Methodology and IPR",
       "course_code": "102909/CO701C",
@@ -44364,7 +44844,7 @@
     },
     {
       "id": "b8b6dc6ed3336101",
-      "sl_no": "3292",
+      "sl_no": "3310",
       "question_paper_code": "Robot Mechanics",
       "course_name": "Robot Mechanics",
       "course_code": "102006/ME704A",
@@ -44379,7 +44859,7 @@
     },
     {
       "id": "56874a32c5277b7e",
-      "sl_no": "3257",
+      "sl_no": "3275",
       "question_paper_code": "Robotics",
       "course_name": "Robotics",
       "course_code": "102001/EC706B",
@@ -44409,7 +44889,7 @@
     },
     {
       "id": "6e428371537f5b64",
-      "sl_no": "3240",
+      "sl_no": "3258",
       "question_paper_code": "Robotics and Industrial Automation",
       "course_name": "Robotics and Industrial Automation",
       "course_code": "102907/AE702C",
@@ -44454,7 +44934,7 @@
     },
     {
       "id": "a81e02f5caa174fd",
-      "sl_no": "3138",
+      "sl_no": "3155",
       "question_paper_code": "Robotics and Industrial Automation#",
       "course_name": "Robotics and Industrial Automation#",
       "course_code": "101002/AE807C",
@@ -44469,7 +44949,7 @@
     },
     {
       "id": "08441baa7bfd19c1",
-      "sl_no": "2998",
+      "sl_no": "3015",
       "question_paper_code": "ROS BASED MODELING",
       "course_name": "ROS BASED MODELING",
       "course_code": "102001/EC401H",
@@ -44484,7 +44964,7 @@
     },
     {
       "id": "8bd06e9f662bc714",
-      "sl_no": "3099",
+      "sl_no": "3116",
       "question_paper_code": "Satellite Communication",
       "course_name": "Satellite Communication",
       "course_code": "102001/EC603E",
@@ -44499,7 +44979,7 @@
     },
     {
       "id": "8a7afdfcd38e867a",
-      "sl_no": "3100",
+      "sl_no": "3117",
       "question_paper_code": "Satellite Communication",
       "course_name": "Satellite Communication",
       "course_code": "102001/EC603E",
@@ -44559,7 +45039,7 @@
     },
     {
       "id": "5c095e30036181bb",
-      "sl_no": "3218",
+      "sl_no": "3236",
       "question_paper_code": "SCADA and DCS",
       "course_name": "SCADA and DCS",
       "course_code": "102002/AE702A",
@@ -44649,7 +45129,7 @@
     },
     {
       "id": "5c86acfef4760d76",
-      "sl_no": "3254",
+      "sl_no": "3272",
       "question_paper_code": "Secure Communication",
       "course_name": "Secure Communication",
       "course_code": "102001/EC703A",
@@ -44739,7 +45219,7 @@
     },
     {
       "id": "434e10e38c8b566a",
-      "sl_no": "3156",
+      "sl_no": "3173",
       "question_paper_code": "Secure Communication#",
       "course_name": "Secure Communication#",
       "course_code": "101001/EC803B",
@@ -44754,7 +45234,7 @@
     },
     {
       "id": "376b70323823110d",
-      "sl_no": "3072",
+      "sl_no": "3089",
       "question_paper_code": "Security in Computing",
       "course_name": "Security in Computing",
       "course_code": "102902/CO600B",
@@ -44769,7 +45249,7 @@
     },
     {
       "id": "1914b3e6048c622b",
-      "sl_no": "3073",
+      "sl_no": "3090",
       "question_paper_code": "Security in Computing",
       "course_name": "Security in Computing",
       "course_code": "102902/CO600B",
@@ -44874,7 +45354,7 @@
     },
     {
       "id": "fafa966437781105",
-      "sl_no": "3147",
+      "sl_no": "3164",
       "question_paper_code": "Services Science and Service Operational Management",
       "course_name": "Services Science and Service Operational Management",
       "course_code": "101009/MS800A",
@@ -44904,7 +45384,7 @@
     },
     {
       "id": "e84bcfc1d4810f42",
-      "sl_no": "3318",
+      "sl_no": "3336",
       "question_paper_code": "Signal Processing",
       "course_name": "Signal Processing",
       "course_code": "102005/EE500D",
@@ -45294,7 +45774,7 @@
     },
     {
       "id": "7b4361a8995a122f",
-      "sl_no": "2966",
+      "sl_no": "2973",
       "question_paper_code": "Signals and Systems",
       "course_name": "Signals and Systems",
       "course_code": "102902/CO400C",
@@ -45354,7 +45834,7 @@
     },
     {
       "id": "fc178545662f2fc6",
-      "sl_no": "3213",
+      "sl_no": "3231",
       "question_paper_code": "Smart Grid and Distributed Energy Technologies",
       "course_name": "Smart Grid and Distributed Energy Technologies",
       "course_code": "102907/EE631M",
@@ -45429,7 +45909,7 @@
     },
     {
       "id": "a943f599f3d235f0",
-      "sl_no": "3163",
+      "sl_no": "3180",
       "question_paper_code": "Smart Grid Technology#",
       "course_name": "Smart Grid Technology#",
       "course_code": "101005/EE803B",
@@ -45444,7 +45924,7 @@
     },
     {
       "id": "bc59aa91c37b6efa",
-      "sl_no": "3198",
+      "sl_no": "3215",
       "question_paper_code": "SoC Design",
       "course_name": "SoC Design",
       "course_code": "202105/EC201C",
@@ -45534,7 +46014,7 @@
     },
     {
       "id": "2c7a2cbc442352aa",
-      "sl_no": "3133",
+      "sl_no": "3150",
       "question_paper_code": "Social Network Analysis#",
       "course_name": "Social Network Analysis#",
       "course_code": "101008/IT803C",
@@ -45564,7 +46044,7 @@
     },
     {
       "id": "dfac49b7b7f63a12",
-      "sl_no": "3078",
+      "sl_no": "3095",
       "question_paper_code": "Soft Computing",
       "course_name": "Soft Computing",
       "course_code": "102003/CS603E",
@@ -45579,7 +46059,7 @@
     },
     {
       "id": "d3435274a0ac302a",
-      "sl_no": "3079",
+      "sl_no": "3096",
       "question_paper_code": "Soft Computing",
       "course_name": "Soft Computing",
       "course_code": "102003/CS603E",
@@ -45759,7 +46239,7 @@
     },
     {
       "id": "a33876dfc110132d",
-      "sl_no": "3227",
+      "sl_no": "3245",
       "question_paper_code": "Soft Skills & Interpersonal Communication",
       "course_name": "Soft Skills & Interpersonal Communication",
       "course_code": "102908/EN701C",
@@ -45804,7 +46284,7 @@
     },
     {
       "id": "f7b72cb98156cacc",
-      "sl_no": "3177",
+      "sl_no": "3194",
       "question_paper_code": "Software Architecture#",
       "course_name": "Software Architecture#",
       "course_code": "101004/IT803D",
@@ -45879,7 +46359,7 @@
     },
     {
       "id": "471c522661c05a26",
-      "sl_no": "3332",
+      "sl_no": "3350",
       "question_paper_code": "Software Design with UML",
       "course_name": "Software Design with UML",
       "course_code": "102009/CU500A",
@@ -46013,8 +46493,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/214150.pdf"
     },
     {
+      "id": "9266d1bcaa52478e",
+      "sl_no": "3004",
+      "question_paper_code": "Software Engineering",
+      "course_name": "Software Engineering",
+      "course_code": "102009/CU400B",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215921.pdf"
+    },
+    {
       "id": "dd48eeeb0b01a09d",
-      "sl_no": "2988",
+      "sl_no": "3003",
       "question_paper_code": "Software Engineering",
       "course_name": "Software Engineering",
       "course_code": "102009/CU400B",
@@ -46044,7 +46539,7 @@
     },
     {
       "id": "0194f2f96f66a7db",
-      "sl_no": "3312",
+      "sl_no": "3330",
       "question_paper_code": "Software Project Management",
       "course_name": "Software Project Management",
       "course_code": "102903/CO501E",
@@ -46074,7 +46569,7 @@
     },
     {
       "id": "b261ca90237383f3",
-      "sl_no": "2914",
+      "sl_no": "2915",
       "question_paper_code": "Software Testing#",
       "course_name": "Software Testing#",
       "course_code": "202902/CS301A",
@@ -46089,7 +46584,7 @@
     },
     {
       "id": "91944b49764c484c",
-      "sl_no": "3364",
+      "sl_no": "3396",
       "question_paper_code": "Software Testing#",
       "course_name": "Software Testing#",
       "course_code": "202902/CS301A",
@@ -46104,7 +46599,7 @@
     },
     {
       "id": "ea394bc328196e24",
-      "sl_no": "2915",
+      "sl_no": "2916",
       "question_paper_code": "Software Testing#",
       "course_name": "Software Testing#",
       "course_code": "202902/CS301A",
@@ -46119,7 +46614,7 @@
     },
     {
       "id": "dff9c2109117b62c",
-      "sl_no": "3145",
+      "sl_no": "3162",
       "question_paper_code": "Software Testing#",
       "course_name": "Software Testing#",
       "course_code": "101003/CS805D",
@@ -46134,7 +46629,7 @@
     },
     {
       "id": "1e4dc574c542c335",
-      "sl_no": "3146",
+      "sl_no": "3163",
       "question_paper_code": "Software Testing#",
       "course_name": "Software Testing#",
       "course_code": "101003/CS805D",
@@ -46404,7 +46899,7 @@
     },
     {
       "id": "929070ef4559dfc1",
-      "sl_no": "2953",
+      "sl_no": "2956",
       "question_paper_code": "Solid State Devices",
       "course_name": "Solid State Devices",
       "course_code": "102001/EC200E",
@@ -46418,8 +46913,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215858.pdf"
     },
     {
+      "id": "d94a84992152971a",
+      "sl_no": "2957",
+      "question_paper_code": "Solid State Devices",
+      "course_name": "Solid State Devices",
+      "course_code": "102001/EC200E",
+      "actual_subject_code": null,
+      "semester": "S2",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S2 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215859.pdf"
+    },
+    {
       "id": "e74d41af39be3ee6",
-      "sl_no": "2931",
+      "sl_no": "2932",
       "question_paper_code": "Solid Waste Management",
       "course_name": "Solid Waste Management",
       "course_code": "102907/CE531M",
@@ -46434,7 +46944,7 @@
     },
     {
       "id": "4ffacfe4dcf4412b",
-      "sl_no": "3346",
+      "sl_no": "3374",
       "question_paper_code": "Solid Waste Management",
       "course_name": "Solid Waste Management",
       "course_code": "102907/CE531M",
@@ -46449,7 +46959,7 @@
     },
     {
       "id": "78ee2e0feb967cfd",
-      "sl_no": "3169",
+      "sl_no": "3186",
       "question_paper_code": "Special Electric Machines#",
       "course_name": "Special Electric Machines#",
       "course_code": "101005/EE802C",
@@ -46464,7 +46974,7 @@
     },
     {
       "id": "1e8f12521617a633",
-      "sl_no": "3168",
+      "sl_no": "3185",
       "question_paper_code": "Special Electric Machines#",
       "course_name": "Special Electric Machines#",
       "course_code": "101005/EE802C",
@@ -46479,7 +46989,7 @@
     },
     {
       "id": "17983b18dd2f56b1",
-      "sl_no": "3262",
+      "sl_no": "3280",
       "question_paper_code": "Special Electrical Machines",
       "course_name": "Special Electrical Machines",
       "course_code": "102005/EE704B",
@@ -46524,7 +47034,7 @@
     },
     {
       "id": "0de91c011876cb7a",
-      "sl_no": "3001",
+      "sl_no": "3018",
       "question_paper_code": "SPEECH RECOGNITION AND SYNTHESIS",
       "course_name": "SPEECH RECOGNITION AND SYNTHESIS",
       "course_code": "102008/AD401H",
@@ -46749,7 +47259,7 @@
     },
     {
       "id": "ee742bd78e371e24",
-      "sl_no": "3284",
+      "sl_no": "3302",
       "question_paper_code": "Statistical Foundations for Data Science",
       "course_name": "Statistical Foundations for Data Science",
       "course_code": "102008/MA300A",
@@ -46914,7 +47424,7 @@
     },
     {
       "id": "8ddcdb703f144595",
-      "sl_no": "2958",
+      "sl_no": "2962",
       "question_paper_code": "Statistical Methods",
       "course_name": "Statistical Methods",
       "course_code": "102009/MA200C",
@@ -46929,7 +47439,7 @@
     },
     {
       "id": "65a049e8ae969182",
-      "sl_no": "2937",
+      "sl_no": "2938",
       "question_paper_code": "Stochastic Process",
       "course_name": "Stochastic Process",
       "course_code": "102908/MA531M",
@@ -46944,7 +47454,7 @@
     },
     {
       "id": "644bd4cd38cfea23",
-      "sl_no": "3352",
+      "sl_no": "3380",
       "question_paper_code": "Stochastic Process",
       "course_name": "Stochastic Process",
       "course_code": "102908/MA531M",
@@ -47034,7 +47544,7 @@
     },
     {
       "id": "3a3e273c16842b3f",
-      "sl_no": "2971",
+      "sl_no": "2980",
       "question_paper_code": "Structural Analysis I",
       "course_name": "Structural Analysis I",
       "course_code": "102007/CE400C",
@@ -47064,7 +47574,7 @@
     },
     {
       "id": "ef4c1f027cb4a6a0",
-      "sl_no": "3302",
+      "sl_no": "3320",
       "question_paper_code": "Structural Analysis II and Software Practices",
       "course_name": "Structural Analysis II and Software Practices",
       "course_code": "102007/CE500A",
@@ -47544,7 +48054,7 @@
     },
     {
       "id": "1779b015da11788f",
-      "sl_no": "3210",
+      "sl_no": "3228",
       "question_paper_code": "Sustainability and Life Cycle Approaches in Engineering",
       "course_name": "Sustainability and Life Cycle Approaches in Engineering",
       "course_code": "102907/CE631M",
@@ -47559,7 +48069,7 @@
     },
     {
       "id": "ecccf3fd46d80989",
-      "sl_no": "3016",
+      "sl_no": "3033",
       "question_paper_code": "SUSTAINABLE AND GREEN TRANSPORT",
       "course_name": "SUSTAINABLE AND GREEN TRANSPORT",
       "course_code": "102907/EE401M",
@@ -47574,7 +48084,7 @@
     },
     {
       "id": "34cccf6eace5e796",
-      "sl_no": "3017",
+      "sl_no": "3034",
       "question_paper_code": "SUSTAINABLE AND GREEN TRANSPORT",
       "course_name": "SUSTAINABLE AND GREEN TRANSPORT",
       "course_code": "102907/EE401M",
@@ -47649,7 +48159,7 @@
     },
     {
       "id": "34aeab3e4e8ce0c7",
-      "sl_no": "3030",
+      "sl_no": "3047",
       "question_paper_code": "Sustainable Construction#",
       "course_name": "Sustainable Construction#",
       "course_code": "101007/CE805D",
@@ -47664,7 +48174,7 @@
     },
     {
       "id": "3eddc1e6113ed7ed",
-      "sl_no": "3029",
+      "sl_no": "3046",
       "question_paper_code": "Sustainable Construction#",
       "course_name": "Sustainable Construction#",
       "course_code": "101007/CE805D",
@@ -47814,7 +48324,7 @@
     },
     {
       "id": "9269f604266e3b13",
-      "sl_no": "3018",
+      "sl_no": "3035",
       "question_paper_code": "SUSTAINABLE MATERIALS AND PRACTICES",
       "course_name": "SUSTAINABLE MATERIALS AND PRACTICES",
       "course_code": "102907/CE401M",
@@ -48233,8 +48743,23 @@
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/211076.pdf"
     },
     {
+      "id": "300909d4e5678a2e",
+      "sl_no": "3371",
+      "question_paper_code": "SYSTEM VERILOG",
+      "course_name": "SYSTEM VERILOG",
+      "course_code": "102001/EC501H",
+      "actual_subject_code": null,
+      "semester": "S5",
+      "exam_type": "Regular",
+      "admission_year": 2024,
+      "exam_month": null,
+      "exam_year": 2024,
+      "raw_exam_details": "B. Tech. Fifth Semester Honour (2024 Admission) End Semester Examination",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/217029.pdf"
+    },
+    {
       "id": "7e8b1e40ec6795c6",
-      "sl_no": "2927",
+      "sl_no": "2928",
       "question_paper_code": "SYSTEM VERILOG",
       "course_name": "SYSTEM VERILOG",
       "course_code": "102001/EC501H",
@@ -48309,7 +48834,7 @@
     },
     {
       "id": "616f11a17e471fe4",
-      "sl_no": "3019",
+      "sl_no": "3036",
       "question_paper_code": "TECHNOLOGY ENTREPRENEURSHIP II QUANTUM MATERIALS AND FUTURE TECHNOLOGIES",
       "course_name": "TECHNOLOGY ENTREPRENEURSHIP II QUANTUM MATERIALS AND FUTURE TECHNOLOGIES",
       "course_code": "102908/PH401M",
@@ -48489,7 +49014,7 @@
     },
     {
       "id": "0263692cadeee0c3",
-      "sl_no": "2977",
+      "sl_no": "2988",
       "question_paper_code": "Theory of Computation",
       "course_name": "Theory of Computation",
       "course_code": "101003/CS400D",
@@ -48519,7 +49044,7 @@
     },
     {
       "id": "1256eb0568331cf1",
-      "sl_no": "3340",
+      "sl_no": "3358",
       "question_paper_code": "Theory of Machines",
       "course_name": "Theory of Machines",
       "course_code": "102006/ME500B",
@@ -48729,7 +49254,7 @@
     },
     {
       "id": "c21088423d7e64e3",
-      "sl_no": "2994",
+      "sl_no": "3011",
       "question_paper_code": "Thermal Systems Engineering",
       "course_name": "Thermal Systems Engineering",
       "course_code": "102006/ME400D",
@@ -48909,7 +49434,7 @@
     },
     {
       "id": "b84fabeb1a5c46ce",
-      "sl_no": "3223",
+      "sl_no": "3241",
       "question_paper_code": "Traffic Engineering and Road Safety",
       "course_name": "Traffic Engineering and Road Safety",
       "course_code": "102908/CE703C",
@@ -48939,7 +49464,7 @@
     },
     {
       "id": "12a1306ff3f06d27",
-      "sl_no": "2967",
+      "sl_no": "2974",
       "question_paper_code": "Transducers and Advanced Instrumentation",
       "course_name": "Transducers and Advanced Instrumentation",
       "course_code": "102002/AE400D",
@@ -49134,7 +49659,7 @@
     },
     {
       "id": "bc2fcbc3155d30aa",
-      "sl_no": "2969",
+      "sl_no": "2976",
       "question_paper_code": "Transportation Engineering and Experimental Practices",
       "course_name": "Transportation Engineering and Experimental Practices",
       "course_code": "102007/CE400A",
@@ -49146,6 +49671,21 @@
       "exam_year": 2026,
       "raw_exam_details": "S4 Btech Regular (2024 admns.) April 2026",
       "download_url": "https://student.rajagiritech.ac.in/storage/qp/215893.pdf"
+    },
+    {
+      "id": "30b0770e4f7d1d77",
+      "sl_no": "2977",
+      "question_paper_code": "Transportation Engineering and Experimental Practices",
+      "course_name": "Transportation Engineering and Experimental Practices",
+      "course_code": "102007/CE400A",
+      "actual_subject_code": null,
+      "semester": "S4",
+      "exam_type": "Supplementary",
+      "admission_year": 2023,
+      "exam_month": "October",
+      "exam_year": 2026,
+      "raw_exam_details": "S4 Btech Supplementary (2023 admns.) October 2026",
+      "download_url": "https://student.rajagiritech.ac.in/storage/qp/215894.pdf"
     },
     {
       "id": "cace4b7a28336408",
@@ -49644,7 +50184,7 @@
     },
     {
       "id": "c4bb83b288fee106",
-      "sl_no": "3020",
+      "sl_no": "3037",
       "question_paper_code": "VLSI Circuit Design",
       "course_name": "VLSI Circuit Design",
       "course_code": "101002/AE800A",
@@ -49659,7 +50199,7 @@
     },
     {
       "id": "73944ea2b6a9b678",
-      "sl_no": "3044",
+      "sl_no": "3061",
       "question_paper_code": "VLSI Circuit Design",
       "course_name": "VLSI Circuit Design",
       "course_code": "102002/AE600B",
@@ -49674,7 +50214,7 @@
     },
     {
       "id": "69ebda966f82411b",
-      "sl_no": "3045",
+      "sl_no": "3062",
       "question_paper_code": "VLSI Circuit Design",
       "course_name": "VLSI Circuit Design",
       "course_code": "102002/AE600B",
@@ -49704,7 +50244,7 @@
     },
     {
       "id": "82d19a2c13cd11d6",
-      "sl_no": "3323",
+      "sl_no": "3341",
       "question_paper_code": "VLSI Design",
       "course_name": "VLSI Design",
       "course_code": "102001/EC500E",
@@ -49734,7 +50274,7 @@
     },
     {
       "id": "3e629f5050f895a2",
-      "sl_no": "3258",
+      "sl_no": "3276",
       "question_paper_code": "VLSI Signal Processing",
       "course_name": "VLSI Signal Processing",
       "course_code": "102001/EC707B",
@@ -49749,7 +50289,7 @@
     },
     {
       "id": "f2421cc44881b8a4",
-      "sl_no": "3199",
+      "sl_no": "3216",
       "question_paper_code": "VLSI System Testing",
       "course_name": "VLSI System Testing",
       "course_code": "202105/EC201D",
@@ -49854,7 +50394,7 @@
     },
     {
       "id": "8529090a7b5349b5",
-      "sl_no": "3190",
+      "sl_no": "3207",
       "question_paper_code": "Web Analytics and Development(WAD)",
       "course_name": "Web Analytics and Development(WAD)",
       "course_code": "202108/IT204C",
@@ -50079,7 +50619,7 @@
     },
     {
       "id": "27d07331cf3f87be",
-      "sl_no": "3324",
+      "sl_no": "3342",
       "question_paper_code": "Web Application Development",
       "course_name": "Web Application Development",
       "course_code": "102004/IT500A",
@@ -50214,7 +50754,7 @@
     },
     {
       "id": "c6c4c58c28bd4a3b",
-      "sl_no": "3308",
+      "sl_no": "3326",
       "question_paper_code": "Web Programming",
       "course_name": "Web Programming",
       "course_code": "102003/CS500B",
@@ -50229,7 +50769,7 @@
     },
     {
       "id": "225fc99024fa8dce",
-      "sl_no": "3330",
+      "sl_no": "3348",
       "question_paper_code": "Web Programming",
       "course_name": "Web Programming",
       "course_code": "102008/AD501E",
@@ -50349,7 +50889,7 @@
     },
     {
       "id": "459828c5faff24a8",
-      "sl_no": "3211",
+      "sl_no": "3229",
       "question_paper_code": "Web Technology",
       "course_name": "Web Technology",
       "course_code": "102905/CS631M",
@@ -50394,7 +50934,7 @@
     },
     {
       "id": "442e9234222185f4",
-      "sl_no": "3097",
+      "sl_no": "3114",
       "question_paper_code": "Wireless and Optical Communication",
       "course_name": "Wireless and Optical Communication",
       "course_code": "102001/EC600D",
@@ -50409,7 +50949,7 @@
     },
     {
       "id": "79cf698ceb563ad3",
-      "sl_no": "3098",
+      "sl_no": "3115",
       "question_paper_code": "Wireless and Optical Communication",
       "course_name": "Wireless and Optical Communication",
       "course_code": "102001/EC600D",
@@ -50574,7 +51114,7 @@
     },
     {
       "id": "578d5d1dbaa38530",
-      "sl_no": "3154",
+      "sl_no": "3171",
       "question_paper_code": "Wireless Communication",
       "course_name": "Wireless Communication",
       "course_code": "101001/EC800A",
@@ -50589,7 +51129,7 @@
     },
     {
       "id": "bd04530a7e533434",
-      "sl_no": "3155",
+      "sl_no": "3172",
       "question_paper_code": "Wireless Communication",
       "course_name": "Wireless Communication",
       "course_code": "101001/EC800A",
