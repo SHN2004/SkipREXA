@@ -945,8 +945,8 @@ async function simulateDragAndDrop(dropZone, file) {
                 clientX: dropZone.offsetLeft + 80,
                 clientY: dropZone.offsetTop + 80
             });
-            dropEvent.preventDefault();
-            dropZone.dispatchEvent(dropEvent);
+            // A page that accepts a drop cancels the event, so don't cancel it ourselves
+            const accepted = !dropZone.dispatchEvent(dropEvent);
             console.log('Dispatched drop event');
             
             // 4. DragLeave
@@ -957,9 +957,10 @@ async function simulateDragAndDrop(dropZone, file) {
             });
             dropZone.dispatchEvent(dragLeaveEvent);
             console.log('Dispatched dragleave');
+            return accepted;
         };
         
-        await simulateDragSequence();
+        return await simulateDragSequence();
         
     } catch (error) {
         console.error('Error simulating enhanced drag and drop:', error);
@@ -1469,9 +1470,11 @@ async function uploadSingleFileToPerplexity(file) {
     if (dropZone) {
         try {
             console.log(`📤 [Perplexity] Drag-dropping ${fileName}...`);
-            await simulateDragAndDrop(dropZone, file);
-            await delay(2000);
-            return { method: 'drag_drop' };
+            if (await simulateDragAndDrop(dropZone, file)) {
+                await delay(2000);
+                return { method: 'drag_drop' };
+            }
+            console.log(`⚠️ [Perplexity] Page ignored the drop for ${fileName}, falling back to file input...`);
         } catch (error) {
             console.log(`⚠️ [Perplexity] Drag-drop failed for ${fileName}, falling back to file input...`);
         }

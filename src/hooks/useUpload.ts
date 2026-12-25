@@ -718,10 +718,11 @@ export async function processUpload(selectedPapers: Paper[], selectedCourses: Co
   } else if (tab.url.includes("perplexity.ai") && tab.id) {
     updateProgress("Uploading to Perplexity...");
     try {
-      await chrome.tabs.sendMessage(tab.id, {
+      const response = await chrome.tabs.sendMessage(tab.id, {
         action: "uploadPDFs",
         pdfs: pdfsToSend,
       });
+      if (!response?.success) throw new Error(response?.error || "Upload failed. Please refresh the page and try again.");
     } catch (e: any) {
       if (e.message && e.message.includes("Receiving end does not exist")) {
         throw new Error("Could not connect. Please refresh the Perplexity page to load the extension.");
@@ -733,10 +734,11 @@ export async function processUpload(selectedPapers: Paper[], selectedCourses: Co
     await new Promise(r => setTimeout(r, 1000));
 
     try {
-      await chrome.tabs.sendMessage(tab.id, {
+      const response = await chrome.tabs.sendMessage(tab.id, {
         action: "uploadPDFs",
         pdfs: pdfsToSend,
       });
+      if (!response?.success) throw new Error(response?.error || "Upload failed. Please refresh the page and try again.");
     } catch (e: any) {
       if (e.message && e.message.includes("Receiving end does not exist")) {
         throw new Error("Could not connect. Please refresh the ChatGPT page to load the extension.");

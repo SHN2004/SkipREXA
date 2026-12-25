@@ -23,7 +23,7 @@
 ### Build the extension
 
 ```bash
-git clone -b perp-test https://github.com/parryandPatch/SkipRexa_Perplexity
+git clone https://github.com/SHN2004/SkipREXA.git
 cd SkipREXA
 npm install
 npm run build
